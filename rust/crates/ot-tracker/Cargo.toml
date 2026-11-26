@@ -1,0 +1,10 @@
+[package]
+name = "ot-tracker"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ot-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true

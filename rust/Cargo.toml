@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+ot-core = { path = "crates/ot-core" }
+ot-tracker = { path = "crates/ot-tracker" }
+ot-parser = { path = "crates/ot-parser" }
+ot-fetch = { path = "crates/ot-fetch" }
+ot-viz = { path = "crates/ot-viz" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+anyhow = "1"
+thiserror = "1"

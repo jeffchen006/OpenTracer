@@ -1,0 +1,12 @@
+[package]
+name = "ot-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "opentracer"
+path = "src/main.rs"
+
+[dependencies]
+ot-core.workspace = true
+anyhow.workspace = true

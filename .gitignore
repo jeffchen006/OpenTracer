@@ -25,3 +25,5 @@ playground.ipynb
 
 *.pickle
 
+*/target
+rust/target
