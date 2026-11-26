@@ -1,0 +1,69 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0x94a69ce1f5effb50e2d3ea666665dfbac26c73d9403c4adaa22c222bb1c8d92b",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "firstCall",
+    "structLogsStart": -1,
+    "addr": "0xaaaa00000000000000000000000000000000000a",
+    "calldata": "0x",
+    "msg.value": "0x0",
+    "structLogsEnd": 18,
+    "gasEnd": 2999946,
+    "Selector": "",
+    "Raw returnvalue": "",
+    "Raw calldata": ""
+   },
+   "internalCalls": [
+    {
+     "info": {
+      "type": "create",
+      "structLogsStart": 2,
+      "addr": "0xbbbb00000000000000000000000000000000000b",
+      "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+      "msg.value": "0x5",
+      "sload/sstore": [
+       [
+        "sstore",
+        "0x0",
+        "0x1",
+        6,
+        7
+       ]
+      ],
+      "structLogsEnd": 10,
+      "gasEnd": 2999970
+     },
+     "internalCalls": []
+    },
+    {
+     "info": {
+      "type": "create2",
+      "structLogsStart": 12,
+      "addr": "0xcccc00000000000000000000000000000000000c",
+      "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+      "sload/sstore": [
+       [
+        "sstore",
+        "0x0",
+        "0x2",
+        4,
+        15
+       ]
+      ],
+      "structLogsEnd": 16,
+      "gasEnd": 2999952,
+      "Selector": "constructor",
+      "Raw returnvalue": "",
+      "Raw calldata": ""
+     },
+     "internalCalls": []
+    }
+   ]
+  }
+ ]
+}

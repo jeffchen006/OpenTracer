@@ -5,6 +5,17 @@ edition.workspace = true
 
 [dependencies]
 ot-core.workspace = true
+ot-tracker.workspace = true
+ot-parser.workspace = true
+ot-fetch.workspace = true
+ot-viz.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 anyhow.workspace = true
+revm = { version = "43", default-features = true }
+rand = { version = "0.8", features = ["small_rng"] }
+flate2 = "1"
+
+[[bin]]
+name = "difftest"
+path = "src/bin/difftest.rs"

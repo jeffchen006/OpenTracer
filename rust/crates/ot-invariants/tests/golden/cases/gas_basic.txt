@@ -1,0 +1,15 @@
+no gas
+0x0000000000000000000000000000000000000000000000000000000000000003
+no gasEnd
+0x0000000000000000000000000000000000000000000000000000000000000004
+==invariant map: 
+{ '0xdeadbeef': {},
+  'deposit0xb6b55f25': { 'require(gasStart - gasEnd <= constant)': 56665,
+                         'require(gasStart <= constant)': 305000},
+  'withdraw0x2E1A7D4D': { 'require(gasStart - gasEnd <= constant)': 10005,
+                          'require(gasStart <= constant)': 90005}}
+Interpretation of the above invariant map: 
+	function deposit0xb6b55f25 requires gasStart <= 305000
+	function deposit0xb6b55f25 requires gasStart - gasEnd <= 56665
+	function withdraw0x2E1A7D4D requires gasStart <= 90005
+	function withdraw0x2E1A7D4D requires gasStart - gasEnd <= 10005

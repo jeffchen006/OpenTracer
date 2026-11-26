@@ -1,0 +1,255 @@
+{
+ "module": "specialStorage",
+ "func": "inferSpecialStorage",
+ "args": [
+  [
+   [
+    "0x5e181bdde2fa8af7265cb3124735e9a13779c021",
+    [
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000001",
+      [
+       [
+        {
+         "addr": "0x5e181bdde2fa8af7265cb3124735e9a13779c021",
+         "sstore": [
+          [
+           "0xd",
+           "0xd3c21bcecceda1000007",
+           5
+          ],
+          [
+           "0xb",
+           999,
+           6
+          ],
+          [
+           "0xc",
+           "0x5",
+           7
+          ],
+          [
+           "0x1234567890",
+           "0x1",
+           8
+          ]
+         ]
+        },
+        {
+         "addr": "0xabc0000000000000000000000000000000009999",
+         "proxy": "0xd77e28a1b9a9cfe1fc2eee70e391c05d25853cbf",
+         "sstore": []
+        },
+        {
+         "addr": "0xabc0000000000000000000000000000000009999"
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000002",
+      [
+       [
+        {
+         "addr": "0x5e181bdde2fa8af7265cb3124735e9a13779c021",
+         "sstore": [
+          [
+           "0xd",
+           "0xd3c21bcecceda100000e",
+           5
+          ],
+          [
+           "0xb",
+           998,
+           6
+          ],
+          [
+           "0xc",
+           "0x5",
+           7
+          ],
+          [
+           "0x1234567890",
+           "0x1",
+           8
+          ]
+         ]
+        },
+        {
+         "addr": "0xabc0000000000000000000000000000000009999",
+         "proxy": "0xd77e28a1b9a9cfe1fc2eee70e391c05d25853cbf",
+         "sstore": []
+        },
+        {
+         "addr": "0xabc0000000000000000000000000000000009999"
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000003",
+      [
+       [
+        {
+         "addr": "0x5e181bdde2fa8af7265cb3124735e9a13779c021",
+         "sstore": [
+          [
+           "0xd",
+           "0xd3c21bcecceda1000015",
+           5
+          ],
+          [
+           "0xb",
+           997,
+           6
+          ],
+          [
+           "0xc",
+           "0x5",
+           7
+          ],
+          [
+           "0x1234567890",
+           "0x1",
+           8
+          ]
+         ]
+        },
+        {
+         "addr": "0xabc0000000000000000000000000000000009999",
+         "proxy": "0xd77e28a1b9a9cfe1fc2eee70e391c05d25853cbf",
+         "sstore": []
+        },
+        {
+         "addr": "0xabc0000000000000000000000000000000009999"
+        }
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "services": {
+  "abi": {
+   "0x5e181bdde2fa8af7265cb3124735e9a13779c021": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ],
+   "0xabc0000000000000000000000000000000003333": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+[Meta Info]  TxHash: 0xed2e82bb59e2ea39bfdc7d08ae2f7fcad7200e00163f6e3440b9a5d72fc3ef5d   tx.origin: 0x9c211bfa6dc329c5e757a223fb72f5481d676dc1
+    [CALL] { value:1.00e+18 } 0x7a250d5630b4cf539739df2c5dacb4c659f2488d.0x38ed1739(de0b...0001) -> 20
+      [sload] 0x8: 0x1
+      [sstore] 0x8: 0x2
+        [STATICCALL] { gas:50000 } 0x6b175474e89094c44da98b954eedeac495271d0f.0x70a08231(ab) -> 3e8
+          [sload] 0xf7bb5e32e7dcc1b54124ab032e8d3728ddffa8e6f9fe66385a3ffce8c5cdc823: 0x3e8
+        [CALL] { gas:120000, value:0.00e+00 } 0x6b175474e89094c44da98b954eedeac495271d0f.0xa9059cbb() -> None
+            [DELEGATECALL] { gas:100000, value:0.00e+00 } 0x1111111111111111111111111111111111111111.0xa9059cbb(beef) -> 1
+              [sload] 0x0: 0x0
+              [sstore] 0x1: 0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        [CALL] { gas:2300, value:4.40e+03 } 0x0000000000000000000000000000000000000abc.fallback() -> None
+        [CREATE2] 0x2222222222222222222222222222222222222222() -> None
+        [CALLCODE] { gas:120000, value:1.12e+03 } 0x3333333333333333333333333333333333333333.0x12345678() -> None

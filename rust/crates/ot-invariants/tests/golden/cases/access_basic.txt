@@ -1,0 +1,40 @@
+func withdraw0x12345678 has more than 5 senders
+func withdrawTo0x12345678 has only 1 sender
+func withdrawTo0xABCDEF01 has only 1 sender
+func withdrawTo0xABCDEF01 has only 1 origin
+==invariant map: 
+{ 'deposit0x12345678': { 'isOriginManager': [ '0xabc000000000000000000000000000000006aaa4',
+                                              '0xabc000000000000000000000000000000006bbb5',
+                                              '0xabc000000000000000000000000000000006ccc6'],
+                         'isSenderManager': [ '0xabc000000000000000000000000000000006aaa4',
+                                              '0xabc000000000000000000000000000000006bbb5',
+                                              '0xabc000000000000000000000000000000006ccc6'],
+                         'require(origin==sender)': True},
+  'withdraw0x12345678': { 'isOriginManager': [ '0xabc000000000000000000000000000000006aaa4',
+                                               '0xabc000000000000000000000000000000006bbb5',
+                                               '0xabc000000000000000000000000000000006ccc6'],
+                          'require(origin==sender)': False},
+  'withdrawTo0x12345678': { 'isOriginManager': [ '0xabc000000000000000000000000000000006aaa4',
+                                                 '0xabc000000000000000000000000000000006bbb5',
+                                                 '0xabc000000000000000000000000000000006ccc6'],
+                            'isSenderOwner': '0xabc000000000000000000000000000000013ffec',
+                            'require(origin==sender)': False},
+  'withdrawTo0xABCDEF01': { 'isOriginOwner': '0xabc000000000000000000000000000000006ccc6',
+                            'isSenderOwner': '0xabc000000000000000000000000000000013ffec',
+                            'require(origin==sender)': False}}
+Interpretation of the above invariant map: 
+For the function deposit0x12345678:
+	is the invariant require(origin==sender) satisfied? True
+	the invariant isSenderManager has parameters ['0xabc000000000000000000000000000000006aaa4', '0xabc000000000000000000000000000000006bbb5', '0xabc000000000000000000000000000000006ccc6']
+	the invariant isOriginManager has parameters ['0xabc000000000000000000000000000000006aaa4', '0xabc000000000000000000000000000000006bbb5', '0xabc000000000000000000000000000000006ccc6']
+For the function withdraw0x12345678:
+	is the invariant require(origin==sender) satisfied? False
+	the invariant isOriginManager has parameters ['0xabc000000000000000000000000000000006aaa4', '0xabc000000000000000000000000000000006bbb5', '0xabc000000000000000000000000000000006ccc6']
+For the function withdrawTo0x12345678:
+	is the invariant require(origin==sender) satisfied? False
+	is the invariant isSenderOwner satisfied? 0xabc000000000000000000000000000000013ffec
+	the invariant isOriginManager has parameters ['0xabc000000000000000000000000000000006aaa4', '0xabc000000000000000000000000000000006bbb5', '0xabc000000000000000000000000000000006ccc6']
+For the function withdrawTo0xABCDEF01:
+	is the invariant require(origin==sender) satisfied? False
+	is the invariant isSenderOwner satisfied? 0xabc000000000000000000000000000000013ffec
+	is the invariant isOriginOwner satisfied? 0xabc000000000000000000000000000000006ccc6

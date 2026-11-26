@@ -1,0 +1,44 @@
+self.calldataStack:
+calldatasize: 0x935
+calldatasize: 0x8fc
+calldatasize: 0x8c4
+calldatasize: 0x8a4
+calldatasize: 0x324
+calldatasize: 0x324
+calldatasize: 0x324
+calldatasize: 0x4
+self.msgSenderStack:
+msgSender: 0xd2306a7187fe8b0c0dee59b50fdc438d2075d24c
+msgSender: 0xd2306a7187fe8b0c0dee59b50fdc438d2075d24c
+msgSender: 0x22a956c4755d8c4294b358dc346e74250e175622
+msgSender: 0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb
+msgSender: 0x22a956c4755d8c4294b358dc346e74250e175622
+msgSender: 0x5b50ccaf4318ec4c4768b84bd62a2e466329e11f
+msgSender: 0x000000000004444c5dc75cb358380d2e3de08a90
+msgSender: 0x5b50ccaf4318ec4c4768b84bd62a2e466329e11f
+self.isDelegateCallStack: [False, False, False, False, False, False, False, False]
+self.contractAddressStack:
+contractAddress: 0xd2306a7187fe8b0c0dee59b50fdc438d2075d24c
+contractAddress: 0x22a956c4755d8c4294b358dc346e74250e175622
+contractAddress: 0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb
+contractAddress: 0x22a956c4755d8c4294b358dc346e74250e175622
+contractAddress: 0x5b50ccaf4318ec4c4768b84bd62a2e466329e11f
+contractAddress: 0x000000000004444c5dc75cb358380d2e3de08a90
+contractAddress: 0x5b50ccaf4318ec4c4768b84bd62a2e466329e11f
+contractAddress: 0x000000000004444c5dc75cb358380d2e3de08a90
+self.funcSelectorStack: ['', '', '0xfa461e33', '0xe0232b42', '0xfa461e33', '0x48c89491', '0x48c89491', '0x91dd7346']
+len: 8
+len: 8
+len: 8
+len: 8
+len: 8
+PY_REF EXCEPTION
+Traceback (most recent call last):
+  File "/zdata/zhiychen/OpenTracer/rust/scripts/py_ref.py", line 129, in main
+    t = PG.analyzeOneTxGlobal(tx, path)
+  File "/tmp/claude-666461/ot-legacy/parserPackage/parserGlobal.py", line 1193, in analyzeOneTxGlobal
+    metaTraceTree = p.parseLogsGlobal(None, txHash, trace)
+  File "/tmp/claude-666461/ot-legacy/parserPackage/parserGlobal.py", line 1053, in parseLogsGlobal
+    sys.exit("Error: calldatasize is changed, size = {} but self.calldataStack[-1][\"calldatasize\"] = {}".format(size, self.calldataStack[-1]["calldatasize"]))
+SystemExit: Error: calldatasize is changed, size = 0x24 but self.calldataStack[-1]["calldatasize"] = 0x4
+

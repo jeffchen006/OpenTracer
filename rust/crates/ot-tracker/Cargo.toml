@@ -7,4 +7,9 @@ edition.workspace = true
 ot-core.workspace = true
 serde.workspace = true
 serde_json.workspace = true
-anyhow.workspace = true
+num-bigint = "0.4"
+num-traits = "0.2"
+indexmap = { version = "2", features = ["serde"] }
+
+[dev-dependencies]
+indexmap = { version = "2", features = ["serde"] }

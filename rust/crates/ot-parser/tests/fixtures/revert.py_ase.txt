@@ -1,0 +1,7 @@
+[Meta Info]  TxHash: 0xa6de185cadd5025ad112692ff4c6e4d195daa4aeca2980b12e73362933d065f2   tx.origin: 0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24
+    [CALL] { value:0.00e+00 } 0xaaaa00000000000000000000000000000000000a.() -> None
+      [sload] 0x9: 0x0
+        [CALL] { gas:50000, value:0.00e+00 } 0xbbbb00000000000000000000000000000000000b.0xa9059cbb(830e...0001) -> None
+          [sstore] 0x5: 0x6
+            [CALL] { gas:50000, value:0.00e+00 } 0xcccc00000000000000000000000000000000000c.0x70a08231(830e...cc1e) -> None
+              [sload] 0x1: 0x1

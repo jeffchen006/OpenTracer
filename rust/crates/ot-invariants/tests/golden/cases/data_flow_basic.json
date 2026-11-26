@@ -1,0 +1,593 @@
+{
+ "module": "dataFlowInfer",
+ "func": "inferDataFlows",
+ "args": [
+  [
+   [
+    "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+    [
+     [
+      "0x000000000000000000000000000000000000000000000000000000000000012c",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         1000,
+         300
+        ],
+        [
+         "msg.data",
+         36,
+         68,
+         12157665459056928801,
+         301
+        ],
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "SLOAD",
+         "0x000000000000000000000000000000000000000000000000000000000000001b",
+         "0x56bc75e2d63100000",
+         400
+        ],
+        [
+         "SELFBALANCE",
+         "0x5",
+         500
+        ],
+        [
+         "BALANCE",
+         9,
+         501
+        ],
+        [
+         "CALLER",
+         3
+        ],
+        {
+         "name": "totalSupply",
+         "outputs": [
+          1000000
+         ],
+         "pc": 600,
+         "outputTypes": [
+          "uint256"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        {
+         "name": "getReserves",
+         "outputs": [
+          0
+         ],
+         "pc": 601,
+         "outputTypes": [
+          "uint112"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        "random"
+       ],
+       "children": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x000000000000000000000000000000000000000000000000000000000000012d",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         2000,
+         300
+        ],
+        [
+         "msg.data",
+         36,
+         68,
+         36472996377170786403,
+         301
+        ],
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "SLOAD",
+         "0x000000000000000000000000000000000000000000000000000000000000001b",
+         "0x56bc75e2d63100001",
+         400
+        ],
+        [
+         "SELFBALANCE",
+         "0x6",
+         500
+        ],
+        [
+         "BALANCE",
+         8,
+         501
+        ],
+        [
+         "CALLER",
+         3
+        ],
+        {
+         "name": "totalSupply",
+         "outputs": [
+          1000001
+         ],
+         "pc": 600,
+         "outputTypes": [
+          "uint256"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        {
+         "name": "getReserves",
+         "outputs": [
+          1
+         ],
+         "pc": 601,
+         "outputTypes": [
+          "uint112"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        "random"
+       ],
+       "children": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x000000000000000000000000000000000000000000000000000000000000012e",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         3000,
+         300
+        ],
+        [
+         "msg.data",
+         36,
+         68,
+         109418989131512359209,
+         301
+        ],
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "SLOAD",
+         "0x000000000000000000000000000000000000000000000000000000000000001b",
+         "0x56bc75e2d63100002",
+         400
+        ],
+        [
+         "SELFBALANCE",
+         "0x7",
+         500
+        ],
+        [
+         "BALANCE",
+         7,
+         501
+        ],
+        [
+         "CALLER",
+         3
+        ],
+        {
+         "name": "totalSupply",
+         "outputs": [
+          1000002
+         ],
+         "pc": 600,
+         "outputTypes": [
+          "uint256"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        {
+         "name": "getReserves",
+         "outputs": [
+          2
+         ],
+         "pc": 601,
+         "outputTypes": [
+          "uint112"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        "random"
+       ],
+       "children": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x000000000000000000000000000000000000000000000000000000000000012f",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         4000,
+         300
+        ],
+        [
+         "msg.data",
+         36,
+         68,
+         328256967394537077627,
+         301
+        ],
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "SLOAD",
+         "0x000000000000000000000000000000000000000000000000000000000000001b",
+         "0x56bc75e2d63100003",
+         400
+        ],
+        [
+         "SELFBALANCE",
+         "0x8",
+         500
+        ],
+        [
+         "BALANCE",
+         6,
+         501
+        ],
+        [
+         "CALLER",
+         3
+        ],
+        {
+         "name": "totalSupply",
+         "outputs": [
+          1000003
+         ],
+         "pc": 600,
+         "outputTypes": [
+          "uint256"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        {
+         "name": "getReserves",
+         "outputs": [
+          3
+         ],
+         "pc": 601,
+         "outputTypes": [
+          "uint112"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        "random"
+       ],
+       "children": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000130",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         5000,
+         300
+        ],
+        [
+         "msg.data",
+         36,
+         68,
+         984770902183611232881,
+         301
+        ],
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "SLOAD",
+         "0x000000000000000000000000000000000000000000000000000000000000001b",
+         "0x56bc75e2d63100004",
+         400
+        ],
+        [
+         "SELFBALANCE",
+         "0x9",
+         500
+        ],
+        [
+         "BALANCE",
+         5,
+         501
+        ],
+        [
+         "CALLER",
+         3
+        ],
+        {
+         "name": "totalSupply",
+         "outputs": [
+          1000004
+         ],
+         "pc": 600,
+         "outputTypes": [
+          "uint256"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        {
+         "name": "getReserves",
+         "outputs": [
+          4
+         ],
+         "pc": 601,
+         "outputTypes": [
+          "uint112"
+         ],
+         "addr": "0xabc0000000000000000000000000000000008888",
+         "inputs": []
+        },
+        "random"
+       ],
+       "children": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x000000000000000000000000000000000000000000000000000000000000018f",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         0,
+         302
+        ],
+        [
+         "msg.data",
+         36,
+         68,
+         7,
+         303
+        ]
+       ],
+       "children": [
+        null,
+        null
+       ],
+       "metaData": {
+        "targetFunc": "swap",
+        "targetFuncType": "deposit",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x30fd944ddd5a68a9ab05048a243b852daf5f707e0448696b172cea89e757f4e5",
+      {
+       "sources": [],
+       "children": [],
+       "metaData": {}
+      }
+     ]
+    ]
+   ]
+  ],
+  [],
+  [
+   "withdraw"
+  ]
+ ],
+ "services": {
+  "abi": {
+   "0x85ca13d8496b2d22d6518faeb524911e096dd7e0": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "swap",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "address"
+      },
+      {
+       "name": "a2",
+       "type": "uint256[]"
+      },
+      {
+       "name": "a3",
+       "type": "uint256"
+      }
+     ]
+    }
+   ],
+   "0xabc0000000000000000000000000000000001111": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "swap",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "address"
+      },
+      {
+       "name": "a2",
+       "type": "uint256[]"
+      },
+      {
+       "name": "a3",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  },
+  "type_length": {
+   "uint256": 32,
+   "address": 32,
+   "uint256[]": 32
+  }
+ }
+}

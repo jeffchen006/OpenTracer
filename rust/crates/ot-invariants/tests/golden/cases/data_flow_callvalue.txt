@@ -1,0 +1,7 @@
+==invariant map: 
+{'callvalue': {'mint_deposit': (5, 7)}, 'dataFlow': {}, 'mapping': {}}
+Interpretation of the above invariant map: 
+For the invariant mapping:
+For the invariant callvalue:
+	It can be applied to function mint_deposit:
+		For Data Source read from pc = 5

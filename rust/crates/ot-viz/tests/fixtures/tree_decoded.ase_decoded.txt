@@ -1,0 +1,6 @@
+[Meta Info]  TxHash: 0x01   tx.origin: 0x02
+    [CALL] { value:0.00e+00 } 0xaaaa.transfer(['0x000000000000000000000000000000000000beef', 1000000000000000000, True]) -> [True]
+      [sload] 0x3[ 0x000000000000000000000000000000000000beef ]: 0x64
+      [sstore] 0x5: 0x1
+        [STATICCALL] { gas:30000 } 0xbbbb.0x313ce567() -> 12
+        [CALL] { gas:30000, value:0.00e+00 } 0xcccc.approve([]) -> 0xdeadbeef

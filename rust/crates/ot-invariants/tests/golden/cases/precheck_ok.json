@@ -1,0 +1,43 @@
+{
+ "module": "dataFlowInfer",
+ "func": "precheck",
+ "args": [
+  [
+   [
+    "0x0000000000000000000000000000000000000000000000000000000000000001",
+    {
+     "sources": [
+      "msg.value",
+      "CALLER",
+      [
+       "x",
+       1
+      ],
+      {
+       "addr": "0xa",
+       "name": "f",
+       "inputs": [
+        1,
+        "b"
+       ]
+      }
+     ],
+     "children": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "metaData": {
+      "targetFunc": "f",
+      "targetFuncType": "withdraw",
+      "pc": 10,
+      "msg.sender": "0xabc0000000000000000000000000000000001111",
+      "tx.origin": "0xabc0000000000000000000000000000000002222"
+     }
+    }
+   ]
+  ]
+ ],
+ "services": {}
+}

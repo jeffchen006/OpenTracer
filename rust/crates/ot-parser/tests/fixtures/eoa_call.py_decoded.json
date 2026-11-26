@@ -1,0 +1,84 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0xb42254ec52207e4281159c5724207f2e2312d5183a837d4b887da9ed9727de5f",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "firstCall",
+    "structLogsStart": -1,
+    "addr": "0xaaaa00000000000000000000000000000000000a",
+    "calldata": "0x",
+    "msg.value": "0x0",
+    "structLogsEnd": 4,
+    "gasEnd": 2999988,
+    "Selector": "",
+    "Raw returnvalue": "",
+    "Raw calldata": "",
+    "name": "fallback",
+    "sload/sstore_decoded": []
+   },
+   "internalCalls": [
+    {
+     "info": {
+      "type": "call",
+      "structLogsStart": 0,
+      "structLogsEnd": 0,
+      "gas": 50000,
+      "addr": "0x830eba02481b20f07cbb988312e23f3ade93cc1e",
+      "msg.value": "0xde0b6b3a7640000",
+      "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+      "retOffset": "0x0",
+      "retLength": "0x0",
+      "name": "fallback",
+      "inputs": [],
+      "Raw calldata": "",
+      "sload/sstore_decoded": []
+     },
+     "internalCalls": []
+    },
+    {
+     "info": {
+      "type": "call",
+      "structLogsStart": 1,
+      "gas": 50000,
+      "addr": "0xbbbb00000000000000000000000000000000000b",
+      "msg.value": "0x0",
+      "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+      "retOffset": "0x80",
+      "retLength": "0x20",
+      "Raw calldata": "a9059cbb000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e0000000000000000000000000000000000000000000000000000000000000001",
+      "structLogsEnd": 3,
+      "gasEnd": 2999991,
+      "Selector": "0xa9059cbb",
+      "Raw returnvalue": "",
+      "name": "fallback",
+      "sload/sstore_decoded": []
+     },
+     "internalCalls": [
+      {
+       "info": {
+        "type": "call",
+        "structLogsStart": 2,
+        "structLogsEnd": 2,
+        "gas": 50000,
+        "addr": "0x830eba02481b20f07cbb988312e23f3ade93cc1e",
+        "msg.value": "0x5",
+        "msg.sender": "0xbbbb00000000000000000000000000000000000b",
+        "retOffset": "0x0",
+        "retLength": "0x0",
+        "name": "fallback",
+        "inputs": [],
+        "Raw calldata": "",
+        "sload/sstore_decoded": []
+       },
+       "internalCalls": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

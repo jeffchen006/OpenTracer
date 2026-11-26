@@ -1,0 +1,14 @@
+name = withdraw+withdraw, maxPC = 1002, minPC = 1000
+==invariant map: 
+{'deposit+deposit': {'transferAmount': (3, 1000000000000000000000)}, 'withdraw+withdraw': {'transferAmount': (1000000000000000000, 1180591620717411303425)}, 'mint+deposit': {'transferAmount': (5, 100)}}
+Interpretation of the above invariant map: 
+For the invariant moneyFlow:
+	It can be applied to function deposit+deposit:
+	 with lowerbound of transferAmount = 3
+	 with upperbound of transferAmount = 1000000000000000000000
+	It can be applied to function withdraw+withdraw:
+	 with lowerbound of transferAmount = 1000000000000000000
+	 with upperbound of transferAmount = 1180591620717411303425
+	It can be applied to function mint+deposit:
+	 with lowerbound of transferAmount = 5
+	 with upperbound of transferAmount = 100

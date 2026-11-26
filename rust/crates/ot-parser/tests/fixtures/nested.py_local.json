@@ -1,0 +1,48 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0x4d5b14044d78fbf0c9dd8b9c49e35f09ee5a6f5b1b3b8117b5d0e15c8dd2cb09",
+  "status": "0x2",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "call",
+    "structLogsStart": 31,
+    "gas": 50000,
+    "addr": "0xbbbb00000000000000000000000000000000000b",
+    "msg.value": "0x0",
+    "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+    "retOffset": "0x80",
+    "retLength": "0x20",
+    "sstore": [
+     [
+      "0x2",
+      "0x4",
+      46
+     ]
+    ],
+    "structLogsEnd": 67,
+    "gasEnd": 2999799,
+    "name": "transfer",
+    "Selector": "0xa9059cbb",
+    "Decoded returnvalue types": [
+     "bool"
+    ],
+    "Decoded returnvalue": [
+     true
+    ],
+    "Decoded calldata types": [
+     "address",
+     "uint256"
+    ],
+    "Decoded calldata": [
+     "0x830eba02481b20f07cbb988312e23f3ade93cc1e",
+     7
+    ]
+   },
+   "internalCalls": []
+  }
+ ]
+}

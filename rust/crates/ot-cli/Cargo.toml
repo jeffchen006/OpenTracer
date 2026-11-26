@@ -2,6 +2,7 @@
 name = "ot-cli"
 version.workspace = true
 edition.workspace = true
+description = "OpenTracer command line (port of main.py)"
 
 [[bin]]
 name = "opentracer"
@@ -9,4 +10,17 @@ path = "src/main.rs"
 
 [dependencies]
 ot-core.workspace = true
+ot-fetch.workspace = true
+ot-parser.workspace = true
+ot-viz.workspace = true
+ot-tracker.workspace = true
+ot-invariants = { path = "../ot-invariants" }
+serde.workspace = true
+serde_json.workspace = true
 anyhow.workspace = true
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+num-bigint = "0.4"
+
+[dev-dependencies]
+tempfile = "3"

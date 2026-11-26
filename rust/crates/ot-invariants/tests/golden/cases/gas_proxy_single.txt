@@ -1,0 +1,10 @@
+==invariant map: 
+{'withdraw0x00f714ce': {}}
+Interpretation of the above invariant map: 
+==invariant map: 
+{ 'deposit0xb6b55f25': { 'require(gasStart - gasEnd <= constant)': 51333,
+                         'require(gasStart <= constant)': 301000},
+  'withdraw0x2E1A7D4D': {}}
+Interpretation of the above invariant map: 
+	function deposit0xb6b55f25 requires gasStart <= 301000
+	function deposit0xb6b55f25 requires gasStart - gasEnd <= 51333

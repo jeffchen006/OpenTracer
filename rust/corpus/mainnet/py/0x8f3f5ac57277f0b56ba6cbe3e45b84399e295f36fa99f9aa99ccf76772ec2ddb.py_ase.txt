@@ -1,0 +1,328 @@
+[Meta Info]  TxHash: 0x8f3f5ac57277f0b56ba6cbe3e45b84399e295f36fa99f9aa99ccf76772ec2ddb   tx.origin: 0x012437b23bb065a70655bd1d4012a1e1a3cf6641
+    [CALL] { value:0.00e+00 } 0x4575d72032d2aabe6dca7213586f95b25850d21d.0xa9059cbb(2000...0000) -> None
+        [CALL] { gas:805621, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.0x23b872dd(8ea9...0000) -> 1
+          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+            [DELEGATECALL] { gas:785823, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.0x23b872dd(8ea9...0000) -> 1
+              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+              [sload] 0xaa9e36f9f55cf525551a89274c91a427f4f0872db25cf45b4ed88130e0b7b319: 0x0
+              [sload] 0x85fe24282fbbaf5a9e520c7c4b79809fff07a1d66683af1672e4ddf71c836513: 0x0
+              [sload] 0x39b1d42d1332179c2b09b2fe47db8df1d0fa9c659207dc1199d6ccf7b316e34a: 0x6cd
+              [sload] 0x59aab6e0936d40cecd5223c7df80e1a4eb7ac87bce9a56edb91116355f3b69ed: 0x0
+              [sload] 0x85fe24282fbbaf5a9e520c7c4b79809fff07a1d66683af1672e4ddf71c836513: 0x0
+              [sload] 0x85fe24282fbbaf5a9e520c7c4b79809fff07a1d66683af1672e4ddf71c836513: 0x0
+              [sload] 0x85fe24282fbbaf5a9e520c7c4b79809fff07a1d66683af1672e4ddf71c836513: 0x0
+              [sstore] 0x85fe24282fbbaf5a9e520c7c4b79809fff07a1d66683af1672e4ddf71c836513: 0x0
+              [sload] 0x39b1d42d1332179c2b09b2fe47db8df1d0fa9c659207dc1199d6ccf7b316e34a: 0x6cd
+              [sload] 0x39b1d42d1332179c2b09b2fe47db8df1d0fa9c659207dc1199d6ccf7b316e34a: 0x6cd
+              [sstore] 0x39b1d42d1332179c2b09b2fe47db8df1d0fa9c659207dc1199d6ccf7b316e34a: 0x6cd
+              [sload] 0x59aab6e0936d40cecd5223c7df80e1a4eb7ac87bce9a56edb91116355f3b69ed: 0x0
+              [sstore] 0x59aab6e0936d40cecd5223c7df80e1a4eb7ac87bce9a56edb91116355f3b69ed: 0x0
+        [CALL] { gas:779844, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.0x23b872dd(2707...0000) -> 1
+          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+            [DELEGATECALL] { gas:766910, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.0x23b872dd(2707...0000) -> 1
+              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+              [sload] 0xaa9e36f9f55cf525551a89274c91a427f4f0872db25cf45b4ed88130e0b7b319: 0x0
+              [sload] 0x80701e761b8d82b44e17cb53694441f27f276c20cf2fbb4ce45d637149d4be32: 0x2c06ed40
+              [sload] 0xcd49ffb2c8f0ed61d9acdee23aef5ffde3b292272eca6fb3da415aa58943793b: 0x0
+              [sload] 0xc6f6084d965ede5a288860d7ba1900578a1cfef3a0c07b7664070e8ea1d036e7: 0x0
+              [sload] 0x80701e761b8d82b44e17cb53694441f27f276c20cf2fbb4ce45d637149d4be32: 0x2c06ed40
+              [sload] 0x80701e761b8d82b44e17cb53694441f27f276c20cf2fbb4ce45d637149d4be32: 0x2c06ed40
+              [sload] 0x80701e761b8d82b44e17cb53694441f27f276c20cf2fbb4ce45d637149d4be32: 0x2c06ed40
+              [sstore] 0x80701e761b8d82b44e17cb53694441f27f276c20cf2fbb4ce45d637149d4be32: 0x2c06ed40
+              [sload] 0xcd49ffb2c8f0ed61d9acdee23aef5ffde3b292272eca6fb3da415aa58943793b: 0x0
+              [sload] 0xcd49ffb2c8f0ed61d9acdee23aef5ffde3b292272eca6fb3da415aa58943793b: 0x0
+              [sstore] 0xcd49ffb2c8f0ed61d9acdee23aef5ffde3b292272eca6fb3da415aa58943793b: 0x0
+              [sload] 0xc6f6084d965ede5a288860d7ba1900578a1cfef3a0c07b7664070e8ea1d036e7: 0x0
+              [sstore] 0xc6f6084d965ede5a288860d7ba1900578a1cfef3a0c07b7664070e8ea1d036e7: 0x0
+        [CALL] { gas:767067, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.0x23b872dd(b1c3...0000) -> 1
+          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+            [DELEGATECALL] { gas:754333, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.0x23b872dd(b1c3...0000) -> 1
+              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+              [sload] 0xaa9e36f9f55cf525551a89274c91a427f4f0872db25cf45b4ed88130e0b7b319: 0x0
+              [sload] 0xcc52be439f17c1b4134df9a31b16efae974f88f642a2fe1abba41223c2b7c317: 0x56c18af99
+              [sload] 0x30e509998a5a0889dc9481b67bbd1db872472c40d1213ad8079c5215913a28eb: 0x95f
+              [sload] 0x9bea20d4576c160e0da6019d85866e8004ef43efa6b87faeb494775523c85852: 0x0
+              [sload] 0xcc52be439f17c1b4134df9a31b16efae974f88f642a2fe1abba41223c2b7c317: 0x56c18af99
+              [sload] 0xcc52be439f17c1b4134df9a31b16efae974f88f642a2fe1abba41223c2b7c317: 0x56c18af99
+              [sload] 0xcc52be439f17c1b4134df9a31b16efae974f88f642a2fe1abba41223c2b7c317: 0x56c18af99
+              [sstore] 0xcc52be439f17c1b4134df9a31b16efae974f88f642a2fe1abba41223c2b7c317: 0x56c18af99
+              [sload] 0x30e509998a5a0889dc9481b67bbd1db872472c40d1213ad8079c5215913a28eb: 0x95f
+              [sload] 0x30e509998a5a0889dc9481b67bbd1db872472c40d1213ad8079c5215913a28eb: 0x95f
+              [sstore] 0x30e509998a5a0889dc9481b67bbd1db872472c40d1213ad8079c5215913a28eb: 0x95f
+              [sload] 0x9bea20d4576c160e0da6019d85866e8004ef43efa6b87faeb494775523c85852: 0x0
+              [sstore] 0x9bea20d4576c160e0da6019d85866e8004ef43efa6b87faeb494775523c85852: 0x0
+        [CALL] { gas:754290, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.0x23b872dd(1852...0000) -> 1
+          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+            [DELEGATECALL] { gas:741755, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.0x23b872dd(1852...0000) -> 1
+              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+              [sload] 0xaa9e36f9f55cf525551a89274c91a427f4f0872db25cf45b4ed88130e0b7b319: 0x0
+              [sload] 0xf4bdb4c2e6fcc91ee78e5e2f4f7b71d991646afd47e162b2c14c80c7caeebe9a: 0x5ec0729aa
+              [sload] 0x394d13727a855dc2abdc71e1098d3badd34e785fe787c7504418ff7780596c7e: 0x0
+              [sload] 0x9e16a7ef015f4a4aa1e3cbb092d85ee0d6307f5560dd81e655d85d9411c77e71: 0x0
+              [sload] 0xf4bdb4c2e6fcc91ee78e5e2f4f7b71d991646afd47e162b2c14c80c7caeebe9a: 0x5ec0729aa
+              [sload] 0xf4bdb4c2e6fcc91ee78e5e2f4f7b71d991646afd47e162b2c14c80c7caeebe9a: 0x5ec0729aa
+              [sload] 0xf4bdb4c2e6fcc91ee78e5e2f4f7b71d991646afd47e162b2c14c80c7caeebe9a: 0x5ec0729aa
+              [sstore] 0xf4bdb4c2e6fcc91ee78e5e2f4f7b71d991646afd47e162b2c14c80c7caeebe9a: 0x5ec0729aa
+              [sload] 0x394d13727a855dc2abdc71e1098d3badd34e785fe787c7504418ff7780596c7e: 0x0
+              [sload] 0x394d13727a855dc2abdc71e1098d3badd34e785fe787c7504418ff7780596c7e: 0x0
+              [sstore] 0x394d13727a855dc2abdc71e1098d3badd34e785fe787c7504418ff7780596c7e: 0x0
+              [sload] 0x9e16a7ef015f4a4aa1e3cbb092d85ee0d6307f5560dd81e655d85d9411c77e71: 0x0
+              [sstore] 0x9e16a7ef015f4a4aa1e3cbb092d85ee0d6307f5560dd81e655d85d9411c77e71: 0x0
+        [CALL] { gas:741513, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.0x23b872dd(a84b...0000) -> 1
+          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+            [DELEGATECALL] { gas:729178, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.0x23b872dd(a84b...0000) -> 1
+              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+              [sload] 0xaa9e36f9f55cf525551a89274c91a427f4f0872db25cf45b4ed88130e0b7b319: 0x0
+              [sload] 0x243521d0bd5f4c0fe90b638161d4a3736400d01257c80a9bbfc3e6e35aa3fd2f: 0x8f0ae67a0
+              [sload] 0x5d710b43aa3bb9f45fef9d2bf6d736bda438872f44040fdbfb565fe102ecb60c: 0x0
+              [sload] 0xa17dec8e800a4d0e45ec4601bf1be37c2b635f798510020707b7d211a40c1bca: 0x0
+              [sload] 0x243521d0bd5f4c0fe90b638161d4a3736400d01257c80a9bbfc3e6e35aa3fd2f: 0x8f0ae67a0
+              [sload] 0x243521d0bd5f4c0fe90b638161d4a3736400d01257c80a9bbfc3e6e35aa3fd2f: 0x8f0ae67a0
+              [sload] 0x243521d0bd5f4c0fe90b638161d4a3736400d01257c80a9bbfc3e6e35aa3fd2f: 0x8f0ae67a0
+              [sstore] 0x243521d0bd5f4c0fe90b638161d4a3736400d01257c80a9bbfc3e6e35aa3fd2f: 0x8f0ae67a0
+              [sload] 0x5d710b43aa3bb9f45fef9d2bf6d736bda438872f44040fdbfb565fe102ecb60c: 0x0
+              [sload] 0x5d710b43aa3bb9f45fef9d2bf6d736bda438872f44040fdbfb565fe102ecb60c: 0x0
+              [sstore] 0x5d710b43aa3bb9f45fef9d2bf6d736bda438872f44040fdbfb565fe102ecb60c: 0x0
+              [sload] 0xa17dec8e800a4d0e45ec4601bf1be37c2b635f798510020707b7d211a40c1bca: 0x0
+              [sstore] 0xa17dec8e800a4d0e45ec4601bf1be37c2b635f798510020707b7d211a40c1bca: 0x0
+        [CALL] { gas:728736, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.0x23b872dd(5edb...0000) -> 1
+          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+            [DELEGATECALL] { gas:716601, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.0x23b872dd(5edb...0000) -> 1
+              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+              [sload] 0xaa9e36f9f55cf525551a89274c91a427f4f0872db25cf45b4ed88130e0b7b319: 0x0
+              [sload] 0xc62cec893741362ced31b27c8121c9e49cc890255ad3f64b3874a00e93dd89ed: 0x125620fa57c
+              [sload] 0xd5c730f4a10255442ea254910f5fdfad91d3a3fb8fec9e29cbc78ff01c7cb70b: 0x0
+              [sload] 0xf2eb26397072301a422db9d0e10bbf84d446e71dfa8b1d0e0e3c4ac7be509789: 0x0
+              [sload] 0xc62cec893741362ced31b27c8121c9e49cc890255ad3f64b3874a00e93dd89ed: 0x125620fa57c
+              [sload] 0xc62cec893741362ced31b27c8121c9e49cc890255ad3f64b3874a00e93dd89ed: 0x125620fa57c
+              [sload] 0xc62cec893741362ced31b27c8121c9e49cc890255ad3f64b3874a00e93dd89ed: 0x125620fa57c
+              [sstore] 0xc62cec893741362ced31b27c8121c9e49cc890255ad3f64b3874a00e93dd89ed: 0x125620fa57c
+              [sload] 0xd5c730f4a10255442ea254910f5fdfad91d3a3fb8fec9e29cbc78ff01c7cb70b: 0x0
+              [sload] 0xd5c730f4a10255442ea254910f5fdfad91d3a3fb8fec9e29cbc78ff01c7cb70b: 0x0
+              [sstore] 0xd5c730f4a10255442ea254910f5fdfad91d3a3fb8fec9e29cbc78ff01c7cb70b: 0x0
+              [sload] 0xf2eb26397072301a422db9d0e10bbf84d446e71dfa8b1d0e0e3c4ac7be509789: 0x0
+              [sstore] 0xf2eb26397072301a422db9d0e10bbf84d446e71dfa8b1d0e0e3c4ac7be509789: 0x0
+        [CALL] { gas:715775, value:0.00e+00 } 0x57e114b691db790c35207b2e685d4a43181e6061.0x23b872dd(ca1a...0000) -> 1
+          [sload] 0x1b174e8b1b5cb5f4693a07c63484087b57654e5249981ba008ac292d15f52d53: 0x0
+          [sstore] 0x1b174e8b1b5cb5f4693a07c63484087b57654e5249981ba008ac292d15f52d53: 0x0
+          [sload] 0x3dbfada69a99a866e12f8a330f254a8e766fc94a017f2750d0f0f7ef9bc19e8c: 0x60dba4f540a10d2e52b6a3
+          [sstore] 0x3dbfada69a99a866e12f8a330f254a8e766fc94a017f2750d0f0f7ef9bc19e8c: 0x60dba4f540a10d2e52b6a3
+          [sload] 0x9ea59b6daf0c77572b34c5d79b363a93fc9cdc166a1690008b8551b712b314a4: 0x0
+          [sstore] 0x9ea59b6daf0c77572b34c5d79b363a93fc9cdc166a1690008b8551b712b314a4: 0x0
+        [CALL] { gas:701264, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(7abd...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0xa1676773e18e1b45418114278cf91fb9d8d09246256b2f5f4c7f07b2dae68ece: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0xba50945b580fb2544b8ee4ea804773f747b0ef8d0661af01c012a0ecbf2068a6: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0xba50945b580fb2544b8ee4ea804773f747b0ef8d0661af01c012a0ecbf2068a6: 0x0
+          [sload] 0xc50377dbb8fc288475bd663f229e8a3b22c7032695a404be044429ecaca12c4c: 0x2e0c0bc99
+          [sstore] 0xc50377dbb8fc288475bd663f229e8a3b22c7032695a404be044429ecaca12c4c: 0x2e0c0bc99
+          [sload] 0xa4deaf703d2947d241e85d28d44caa842015091d2d23538ab644351f480b0345: 0x0
+          [sstore] 0xa4deaf703d2947d241e85d28d44caa842015091d2d23538ab644351f480b0345: 0x0
+        [CALL] { gas:677278, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(df67...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x2cfb4ddf48f60f23716d32927a5f9bba9baa28df94ffb739fa34928dbd91939d: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0xf534cecd49568279a136b1b923a2712587dd9829a374bbf211face32d478ff60: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0xf534cecd49568279a136b1b923a2712587dd9829a374bbf211face32d478ff60: 0x0
+          [sload] 0x171bab313fdeeef745ef42e0dde5728a805e00b144b9e75b219a5838e33b8fd: 0x13f2cd7f18
+          [sstore] 0x171bab313fdeeef745ef42e0dde5728a805e00b144b9e75b219a5838e33b8fd: 0x13f2cd7f18
+          [sload] 0x441921b8fcb4ca58c90ea79e4c67a55cf8d47b8bcb9cc7550dc169da9ea92cbd: 0x709
+          [sstore] 0x441921b8fcb4ca58c90ea79e4c67a55cf8d47b8bcb9cc7550dc169da9ea92cbd: 0x709
+        [CALL] { gas:663792, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(f5c8...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0xae337ccd4d9edfbb3225089511ec853fc1701bd4275b5d629cd16856d3d9563: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x9663207f1dbcf29c4abdc4a4ba94af8c17e89053fbd99d6390a542de001ef6c: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x9663207f1dbcf29c4abdc4a4ba94af8c17e89053fbd99d6390a542de001ef6c: 0x0
+          [sload] 0xa97cc45fd1f29516c2d437709ccba716f7c22ab22c462b9032b7f1d81aab9907: 0x5d21dba00
+          [sstore] 0xa97cc45fd1f29516c2d437709ccba716f7c22ab22c462b9032b7f1d81aab9907: 0x5d21dba00
+          [sload] 0xffba37240c09cd2d3a22606527293902fa3f03a3bd2c6a8f458d699c1d1268e5: 0x0
+          [sstore] 0xffba37240c09cd2d3a22606527293902fa3f03a3bd2c6a8f458d699c1d1268e5: 0x0
+        [CALL] { gas:650306, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(a74a...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x997aeff83c6470facdcb86bab98ddbac4976469655e1c8523625fdc39744b0b0: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x8ccb682d205c2f0719c717cb3dcfb825872297946b23ab050161ab078d1f7f01: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x8ccb682d205c2f0719c717cb3dcfb825872297946b23ab050161ab078d1f7f01: 0x0
+          [sload] 0xa9d27fd8b0cd7513f31001a963645ba9f9e25618b00ae3059fcfda123dd93303: 0x13d5bc970
+          [sstore] 0xa9d27fd8b0cd7513f31001a963645ba9f9e25618b00ae3059fcfda123dd93303: 0x13d5bc970
+          [sload] 0x3268db03616c8af3b58e7e5d5031119c4bb5bc8027a0e6d9b6da86acc7812479: 0x0
+          [sstore] 0x3268db03616c8af3b58e7e5d5031119c4bb5bc8027a0e6d9b6da86acc7812479: 0x0
+        [CALL] { gas:636820, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(5298...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x9a476df5acd321db6c08633431b06f9e6f87e6f38b05bc74b965d63dfaee2083: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0xb55d7deb5e9b319a20664412f506455c67c59cecde28d09484cae9a2e1edaa72: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0xb55d7deb5e9b319a20664412f506455c67c59cecde28d09484cae9a2e1edaa72: 0x0
+          [sload] 0x7ed34f47f423bcdf4228a2161bd9f1ad7461f68245bf818e7906cd144fe5ec77: 0x64
+          [sstore] 0x7ed34f47f423bcdf4228a2161bd9f1ad7461f68245bf818e7906cd144fe5ec77: 0x64
+          [sload] 0x79d100ed0955e41dd6e3be57af6ef5a4e8652637515988872dac2d5c02ca2ce5: 0x4b
+          [sstore] 0x79d100ed0955e41dd6e3be57af6ef5a4e8652637515988872dac2d5c02ca2ce5: 0x4b
+        [CALL] { gas:623334, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(b84e...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x7978808acd92632ba94bad41380b4cabf3af45ba200ca9719ad48b39e7049aa: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0xf1e355a7b3f1fa3e225c05e7eddda70e2cc8a1ff44d1b584efe8fad0aaffb152: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0xf1e355a7b3f1fa3e225c05e7eddda70e2cc8a1ff44d1b584efe8fad0aaffb152: 0x0
+          [sload] 0x1c7079e2cc7e3e5d752b0816c9e2692abbe4c59a81d85bb8fb7b19164d5ebb65: 0x0
+          [sstore] 0x1c7079e2cc7e3e5d752b0816c9e2692abbe4c59a81d85bb8fb7b19164d5ebb65: 0x0
+          [sload] 0xf3042f1408e78e4532828daf6535d358c8a51258bb9ecd152d275e669c3b9466: 0x0
+          [sstore] 0xf3042f1408e78e4532828daf6535d358c8a51258bb9ecd152d275e669c3b9466: 0x0
+        [CALL] { gas:609848, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(5ee8...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0xdf71cdd4ef1eac58daafb0446568bb2f6e0e95327ee5475c6a4354023a7058b7: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x880a93c065d41c0c5b3498410a234cddd1f618eac881aa3ba7338940b53fcd45: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x880a93c065d41c0c5b3498410a234cddd1f618eac881aa3ba7338940b53fcd45: 0x0
+          [sload] 0x1429c01ac3adde9039e049129943c32d79ee0571cba361ff877d78176d95031e: 0xe2500ed8fc8
+          [sstore] 0x1429c01ac3adde9039e049129943c32d79ee0571cba361ff877d78176d95031e: 0xe2500ed8fc8
+          [sload] 0x85444943b9eb29e12c23c4a6256f4b219e97122f505767d1a875751415acb929: 0x72a
+          [sstore] 0x85444943b9eb29e12c23c4a6256f4b219e97122f505767d1a875751415acb929: 0x72a
+        [CALL] { gas:596362, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(6687...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x2fcaaaa87c214a954e12fbeee0b91186e73c1f9991005109c577450c0e53f3e3: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x210eb1de935d6cb568abf8a1ae067edadca925ad873913e5270f0d02f1de6833: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x210eb1de935d6cb568abf8a1ae067edadca925ad873913e5270f0d02f1de6833: 0x0
+          [sload] 0xa88b5b931fe893112fc4be02dc50247870f3f3000a300f49f2d12e5352b35f5e: 0x336acfe75
+          [sstore] 0xa88b5b931fe893112fc4be02dc50247870f3f3000a300f49f2d12e5352b35f5e: 0x336acfe75
+          [sload] 0x85a1c87bc6d5ec3bc5d7317d3502b61d1b851bad6da3ebab0963f4c0cc53a72b: 0x259
+          [sstore] 0x85a1c87bc6d5ec3bc5d7317d3502b61d1b851bad6da3ebab0963f4c0cc53a72b: 0x259
+        [CALL] { gas:582876, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(ecc3...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x1543a6971194d4ce8bb15fd3c8ac365d911326c0944a046cba38e3ad8e516d65: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x5e125f0f4fa3f70609dce6cf5b01cb27d805367a69975822e1966f0879f60044: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x5e125f0f4fa3f70609dce6cf5b01cb27d805367a69975822e1966f0879f60044: 0x0
+          [sload] 0x80576eea78ca5147f474649ad17c42071490324127ca869cdd664bb0447a461: 0x12c
+          [sstore] 0x80576eea78ca5147f474649ad17c42071490324127ca869cdd664bb0447a461: 0x12c
+          [sload] 0x823ca141bde02c1ec23668b11087c41a05ca47a20c3d4c6b5c8fd4b08b8a27: 0x2d8
+          [sstore] 0x823ca141bde02c1ec23668b11087c41a05ca47a20c3d4c6b5c8fd4b08b8a27: 0x2d8
+        [CALL] { gas:569390, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(76c6...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0xf34548f8601868b6ae6aad49e3e82cb585abbb98a81b230e6c121130aefab82d: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0xcf9de7d009ee8b72f887892843611fa4340a3aaf1eb7f178fcdc9929bfe7a8e: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0xcf9de7d009ee8b72f887892843611fa4340a3aaf1eb7f178fcdc9929bfe7a8e: 0x0
+          [sload] 0xf53195f6b61344ebe58152634c0e582fbe44500e6bf308689ea578a742b7c066: 0x684edba270
+          [sstore] 0xf53195f6b61344ebe58152634c0e582fbe44500e6bf308689ea578a742b7c066: 0x684edba270
+          [sload] 0x3c9143d546e079c9a0377269f4d602153c584fad308c52ff519439df5f71c8d3: 0x7d1
+          [sstore] 0x3c9143d546e079c9a0377269f4d602153c584fad308c52ff519439df5f71c8d3: 0x7d1
+        [CALL] { gas:555904, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(e7a1...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x6a8212a77852c9f4da6927101ca5adad019cfb7938538a3bfed96a54794c6f64: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x5bc07672a197bfa36d24bf2bbbf20bb98587e790974755ec2214d86183b6e80a: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x5bc07672a197bfa36d24bf2bbbf20bb98587e790974755ec2214d86183b6e80a: 0x0
+          [sload] 0xc58e926020a1c0611528c6714361acf48ca8459fe39e3eb9b2edbef10982ec1f: 0x2098b5b8fa
+          [sstore] 0xc58e926020a1c0611528c6714361acf48ca8459fe39e3eb9b2edbef10982ec1f: 0x2098b5b8fa
+          [sload] 0x9b8e321ca55874ac1e7458671d73ebb8a42ad6f840d6f212f58f6f35a4911b0c: 0x0
+          [sstore] 0x9b8e321ca55874ac1e7458671d73ebb8a42ad6f840d6f212f58f6f35a4911b0c: 0x0
+        [CALL] { gas:542418, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(283a...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x286ad55e47b09a11714fcf43afeb7b7e16696fe0d390e439c9c9eef9a2236fbc: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x83a00d4b5d04ab60b637e65f066b6adb570b5c7e4da53fa636ea13b2a75ae204: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x83a00d4b5d04ab60b637e65f066b6adb570b5c7e4da53fa636ea13b2a75ae204: 0x0
+          [sload] 0xe675381295902a7a28288521b46b6210815cd9c89ebe1dee7d65a63869415e91: 0x75c661961
+          [sstore] 0xe675381295902a7a28288521b46b6210815cd9c89ebe1dee7d65a63869415e91: 0x75c661961
+          [sload] 0x9d9fef553a5cc7e55aedeac2ef7ea707162cf6ee77a0a7375cf83449d37a9976: 0x0
+          [sstore] 0x9d9fef553a5cc7e55aedeac2ef7ea707162cf6ee77a0a7375cf83449d37a9976: 0x0
+        [CALL] { gas:528932, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(f988...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x6fa144419ae25171085d7897523883f3aca9f1323d66ba9d0df1efeba48a3e61: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x3eab28cc08b0a36665c5a1f7f0e53672f2d6ab93a9cb7abb076949f2407ad444: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x3eab28cc08b0a36665c5a1f7f0e53672f2d6ab93a9cb7abb076949f2407ad444: 0x0
+          [sload] 0xd3a67cde8b283aba4590f6916e7a799f95a1c466e13c8dc9eedf770059a4aae2: 0x25d97af1224
+          [sstore] 0xd3a67cde8b283aba4590f6916e7a799f95a1c466e13c8dc9eedf770059a4aae2: 0x25d97af1224
+          [sload] 0x31a5f88c307f754b8617845d0b68287425b9854356c6093f8f993128c8699348: 0x76a
+          [sstore] 0x31a5f88c307f754b8617845d0b68287425b9854356c6093f8f993128c8699348: 0x76a
+        [CALL] { gas:515446, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(704f...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x85e0e040e4c7fd980bd7c879489863468b33543b24425e93cfde5641b214cb08: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x2c71e3965b089cbe12dbe63a3f167efa20fbe0f715da1e8159676c168e4141eb: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x2c71e3965b089cbe12dbe63a3f167efa20fbe0f715da1e8159676c168e4141eb: 0x0
+          [sload] 0x67b80018734932d29aaf079a9538ca8dfc874735b982abed1b4cf2dede5d606d: 0x629c4a739
+          [sstore] 0x67b80018734932d29aaf079a9538ca8dfc874735b982abed1b4cf2dede5d606d: 0x629c4a739
+          [sload] 0xb2a1c03352a7c948437e6aa4806bd7bd5ea8678ed969d133565f92d84145967d: 0x0
+          [sstore] 0xb2a1c03352a7c948437e6aa4806bd7bd5ea8678ed969d133565f92d84145967d: 0x0
+        [CALL] { gas:501960, value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x23b872dd(3107...0000) -> None
+          [sload] 0x0: 0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828
+          [sload] 0x253444a1511f9241b006dd9b4fb316e173f46808479d36db31df9392cd6174e8: 0x0
+          [sload] 0xa: 0x0
+          [sload] 0x90a4d1e9493c2b4acfe7ba5c3c31878f33c0293af0f4994e8f1caa355ccf4c2a: 0x0
+          [sload] 0x3: 0x0
+          [sload] 0x4: 0x0
+          [sstore] 0x90a4d1e9493c2b4acfe7ba5c3c31878f33c0293af0f4994e8f1caa355ccf4c2a: 0x0
+          [sload] 0x9dda6e98b8f3612294a7e44cd2c1c43dbdb5a60537a392aaa61a55671a7f1aee: 0x2da6159324
+          [sstore] 0x9dda6e98b8f3612294a7e44cd2c1c43dbdb5a60537a392aaa61a55671a7f1aee: 0x2da6159324
+          [sload] 0x1cd497a3c1192d20523564a25e34f47a7edd8a0c482e89fea282136467f0fbc7: 0x0
+          [sstore] 0x1cd497a3c1192d20523564a25e34f47a7edd8a0c482e89fea282136467f0fbc7: 0x0
+        [CALL] { gas:488278, value:0.00e+00 } 0x7d8daff6d70cead12c6f077048552cf89130a2b1.0x23b872dd(9de7...0000) -> 1
+          [sload] 0xda6b36dce6cd077c9294b767ef862c4343c02771bf9ab967a7ffe43c44c1eb9e: 0x0
+          [sload] 0x9a69ef2e48f5e7d4c9689807a7147124f7a1118992860b778254dc45652a7d10: 0x22519070a4d234cb780000
+          [sstore] 0x9a69ef2e48f5e7d4c9689807a7147124f7a1118992860b778254dc45652a7d10: 0x22519070a4d234cb780000
+          [sload] 0xdc3359c9e20237619c135adc76faffe2cd48209cec55b1329a34ebf9b7971854: 0x0
+          [sstore] 0xdc3359c9e20237619c135adc76faffe2cd48209cec55b1329a34ebf9b7971854: 0x0
+          [sload] 0x1d4d1c0a2dd7adf7ad3798d9217eaeb9fcc2decb51bfd2acade3da957b1de1d6: 0x0
+          [sstore] 0x1d4d1c0a2dd7adf7ad3798d9217eaeb9fcc2decb51bfd2acade3da957b1de1d6: 0x0
+        [CALL] { gas:470860, value:0.00e+00 } 0x4c9edd5852cd905f086c759e8383e09bff1e68b3.0x23b872dd(aca2...0000) -> 1
+          [sload] 0xa154828db4270382a61b78f67837bb01c0e5ae226e5ef44274a50ffdc9acba62: 0x0
+          [sstore] 0xa154828db4270382a61b78f67837bb01c0e5ae226e5ef44274a50ffdc9acba62: 0x0
+          [sload] 0x3ea87814e3c6812ed1953964678951a553d19abc1c761d038409e9af07656502: 0x0
+          [sstore] 0x3ea87814e3c6812ed1953964678951a553d19abc1c761d038409e9af07656502: 0x0
+          [sload] 0x49fff014d79e8c19036657d223c8629142a7fd1722d97c60201541096c362161: 0x0
+          [sstore] 0x49fff014d79e8c19036657d223c8629142a7fd1722d97c60201541096c362161: 0x0
+        [CALL] { gas:456271, value:0.00e+00 } 0x6c3ea9036406852006290770bedfcaba0e23a0e8.0x23b872dd(7a9e...0000) -> 1
+          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0xc94bcf6e1d8b3558e3b62e743630d50497e3851c
+          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x8c35caa5fd5bdc64b6b11344ad57594a3676256a
+            [DELEGATECALL] { gas:441936, value:0.00e+00 } 0x8c35caa5fd5bdc64b6b11344ad57594a3676256a.0x23b872dd(7a9e...0000) -> 1
+              [sload] 0x4: 0x644bd0248d5f89e4f6e845a91d15c23591e5d33
+              [sload] 0xf4297ff99743186385b9a5fe06203f8690ed5fedae3a2e72167386a267c681fe: 0x0
+              [sload] 0xc091bf76ebbf8155f865bf87e94a34964c27856f499fcebb6450d7d0e8d8e45f: 0x0
+              [sload] 0xd7bc703e2e388becf36fe9da335e18bb1cb9570623c5fd844bb76b61d0096db3: 0x0
+              [sload] 0xfddb4f43dd486f461be464bdaf8e91b2a043195fd7469dca6634c930bd0fafb4: 0x0
+              [sload] 0xf4117c699883467771c0f530820ec7803a59550532a243d99205165c85f6cc7a: 0x8736ac5be
+              [sload] 0xf4117c699883467771c0f530820ec7803a59550532a243d99205165c85f6cc7a: 0x8736ac5be
+              [sstore] 0xf4117c699883467771c0f530820ec7803a59550532a243d99205165c85f6cc7a: 0x8736ac5be
+              [sload] 0x248a6071392a8c12a6366b47d72e886d3563d0bfb64ec7ae76c2412a9be12021: 0x0
+              [sstore] 0x248a6071392a8c12a6366b47d72e886d3563d0bfb64ec7ae76c2412a9be12021: 0x0
+              [sload] 0xc091bf76ebbf8155f865bf87e94a34964c27856f499fcebb6450d7d0e8d8e45f: 0x0
+              [sstore] 0xc091bf76ebbf8155f865bf87e94a34964c27856f499fcebb6450d7d0e8d8e45f: 0x0

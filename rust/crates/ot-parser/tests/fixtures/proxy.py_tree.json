@@ -1,0 +1,90 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0x349381c1447d5247c9d0360cc20f41aad457c7bc52b37ccddf7c1b1db59b462d",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "firstCall",
+    "structLogsStart": -1,
+    "addr": "0x0000000000085d4780b73119b644ae5ecd22b376",
+    "calldata": "0xa9059cbb000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e00000000000000000000000000000000000000000000006d65d13dabfeccdc8c",
+    "msg.value": "0x0",
+    "sload/sstore": [
+     [
+      "sload",
+      "0x6e41e0fbe643dfdb6043698bf865aada82dc46b953f754a3468eaa272a362dc7",
+      "0xb650eb28d35691dd1bd481325d40e65273844f9b",
+      37,
+      5
+     ]
+    ],
+    "structLogsEnd": 92,
+    "gasEnd": 2999724,
+    "Selector": "",
+    "Raw returnvalue": "0000000000000000000000000000000000000000000000000000000000000001",
+    "Raw calldata": "A9059CBB000000000000000000000000830EBA02481B20F07CBB988312E23F3ADE93CC1E00000000000000000000000000000000000000000000006D65D13DABFECCDC8C"
+   },
+   "internalCalls": [
+    {
+     "info": {
+      "type": "delegatecall",
+      "structLogsStart": 16,
+      "gas": 68985,
+      "addr": "0xb650eb28d35691dd1bd481325d40e65273844f9b",
+      "msg.sender": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24",
+      "retOffset": "0x0",
+      "retLength": "0x20",
+      "proxy": "0x0000000000085d4780b73119b644ae5ecd22b376",
+      "Raw calldata": "a9059cbb000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e00000000000000000000000000000000000000000000006d65d13dabfeccdc8c",
+      "msg.value": "0x0",
+      "sload/sstore": [
+       [
+        "sload",
+        "0xd9db5c8b748acb11ccfc8f1de90c21032834bbac7c7506aba03614eebc209a11",
+        "0x0",
+        90,
+        56
+       ],
+       [
+        "sload",
+        "0xec01746e8e90bd328487896e4a321e712fca6dc8e63894b574abdd7f604679cc",
+        "0x0",
+        160,
+        69
+       ],
+       [
+        "sload",
+        "0xd0d5ab6396a7546ff8fd2ace4291181e66a87c625f7c7a692a26032f794550e",
+        "0x6d65d13dabfeccdc8c",
+        195,
+        72
+       ],
+       [
+        "sstore",
+        "0xd0d5ab6396a7546ff8fd2ace4291181e66a87c625f7c7a692a26032f794550e",
+        "0x0",
+        232,
+        76
+       ],
+       [
+        "sstore",
+        "0xec01746e8e90bd328487896e4a321e712fca6dc8e63894b574abdd7f604679cc",
+        "0x6d65d13dabfeccdc8c",
+        276,
+        79
+       ]
+      ],
+      "structLogsEnd": 87,
+      "gasEnd": 2999739,
+      "Selector": "0xa9059cbb",
+      "Raw returnvalue": "0000000000000000000000000000000000000000000000000000000000000001"
+     },
+     "internalCalls": []
+    }
+   ]
+  }
+ ]
+}

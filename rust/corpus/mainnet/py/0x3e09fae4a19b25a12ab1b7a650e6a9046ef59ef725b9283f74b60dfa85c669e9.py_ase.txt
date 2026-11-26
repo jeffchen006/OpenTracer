@@ -1,0 +1,4 @@
+[Meta Info]  TxHash: 0x3e09fae4a19b25a12ab1b7a650e6a9046ef59ef725b9283f74b60dfa85c669e9   tx.origin: 0xfec3406b47b36fff42b97a300ccba6729ca7c169
+    [CALL] { value:0.00e+00 } 0xdac17f958d2ee523a2206206994597c13d831ec7.0x095ea7b3(709D...0000) -> None
+      [sload] 0xa: 0x0
+      [sstore] 0x33d7b4ca52ef1eeee7b45f396c0e3b67704fa9318e57c449f062b5e857964262: 0x0

@@ -1,0 +1,160 @@
+{
+ "module": "gasControlInfer",
+ "func": "inferGasControl",
+ "args": [
+  [
+   [
+    "0xabc0000000000000000000000000000000001111",
+    [
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000001",
+      [
+       [
+        {
+         "name": "deposit",
+         "Selector": "0x1",
+         "gas": "0x10",
+         "gasEnd": 3
+        }
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "services": {
+  "abi": {
+   "0xabc0000000000000000000000000000000001111": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ],
+   "0x9b3be0cc5dd26fd0254088d03d8206792715588b": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  },
+  "func_sig_map": {
+   "0xabc0000000000000000000000000000000001111": {
+    "0x2e1a7d4d": [
+     "withdraw",
+     [
+      "uint256"
+     ],
+     [],
+     false
+    ]
+   }
+  }
+ }
+}

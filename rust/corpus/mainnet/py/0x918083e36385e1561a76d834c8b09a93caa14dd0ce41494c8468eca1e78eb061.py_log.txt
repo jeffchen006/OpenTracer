@@ -1,0 +1,32 @@
+self.calldataStack:
+calldatasize: 0x10e4
+calldatasize: 0x1004
+calldatasize: 0x6f8
+calldatasize: 0x15e
+self.msgSenderStack:
+msgSender: 0x5bfbea9be2988c9aa9ff49b8724d2d37ef8e4722
+msgSender: 0x5567954cd026cebfe486062cb75848e0f1c12e58
+msgSender: 0x0729e2a4716d9f7dd17858d5d504426d228697f7
+msgSender: 0xaddc26a3854feabfd20d6bf658254088d83a425a
+self.isDelegateCallStack: [False, False, False, False]
+self.contractAddressStack:
+contractAddress: 0x5567954cd026cebfe486062cb75848e0f1c12e58
+contractAddress: 0x0729e2a4716d9f7dd17858d5d504426d228697f7
+contractAddress: 0xaddc26a3854feabfd20d6bf658254088d83a425a
+contractAddress: 0x000000000004444c5dc75cb358380d2e3de08a90
+self.funcSelectorStack: ['', '0xf9e4bab4', '0xcd6e13f7', '0x1fff991f']
+len: 4
+len: 4
+len: 4
+len: 4
+len: 4
+PY_REF EXCEPTION
+Traceback (most recent call last):
+  File "/zdata/zhiychen/OpenTracer/rust/scripts/py_ref.py", line 129, in main
+    t = PG.analyzeOneTxGlobal(tx, path)
+  File "/tmp/claude-666461/ot-legacy/parserPackage/parserGlobal.py", line 1193, in analyzeOneTxGlobal
+    metaTraceTree = p.parseLogsGlobal(None, txHash, trace)
+  File "/tmp/claude-666461/ot-legacy/parserPackage/parserGlobal.py", line 1053, in parseLogsGlobal
+    sys.exit("Error: calldatasize is changed, size = {} but self.calldataStack[-1][\"calldatasize\"] = {}".format(size, self.calldataStack[-1]["calldatasize"]))
+SystemExit: Error: calldatasize is changed, size = 0x164 but self.calldataStack[-1]["calldatasize"] = 0x15e
+

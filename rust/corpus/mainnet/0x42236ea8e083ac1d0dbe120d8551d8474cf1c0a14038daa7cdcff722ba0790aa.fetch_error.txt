@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/zdata/zhiychen/OpenTracer/rust/scripts/fetch_mainnet.py", line 72, in main
+    d = fe.getTrace(tx, FullTrace=False)
+  File "/tmp/claude-666461/ot-legacy/fetchPackage/fetchTrace.py", line 250, in getTrace
+    result_dict = self.cookResult(result, FullTrace=FullTrace)
+  File "/tmp/claude-666461/ot-legacy/fetchPackage/fetchTrace.py", line 262, in cookResult
+    structLog_dict_copy = self.pruneStructLog(structLog_dict, FullTrace=FullTrace)
+  File "/tmp/claude-666461/ot-legacy/fetchPackage/fetchTrace.py", line 82, in pruneStructLog
+    error_dict = dict(structLog_copy["error"]).copy()
+ValueError: dictionary update sequence element #0 has length 1; 2 is required

@@ -1,0 +1,67 @@
+{
+ "module": "reentrancyInfer",
+ "func": "inferReentrancy",
+ "args": [
+  [
+   [
+    "0xabc0000000000000000000000000000000001111",
+    [
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000001",
+      [
+       [
+        {
+         "name": "deposit",
+         "structLogsStart": 0,
+         "structLogsEnd": 100
+        },
+        {
+         "name": "balanceOf",
+         "structLogsStart": 3,
+         "structLogsEnd": 5
+        },
+        {
+         "name": "withdraw",
+         "structLogsStart": 10,
+         "structLogsEnd": 50
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000001",
+      [
+       [
+        {
+         "name": "withdraw",
+         "structLogsStart": 10,
+         "structLogsEnd": 50
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000002",
+      [
+       [
+        {
+         "name": "deposit",
+         "structLogsStart": 0,
+         "structLogsEnd": 10
+        },
+        {
+         "name": "deposit",
+         "structLogsStart": 20,
+         "structLogsEnd": 30
+        }
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  [],
+  []
+ ],
+ "services": {}
+}

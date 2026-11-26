@@ -1,0 +1,5 @@
+{'meta': True, 'txHash': '0xabc', 'origin': '0xdef', 'status': 'reverted'}
+  {'type': 'firstCall', 'structLogsStart': -1, 'addr': '0x4444444444444444444444444444444444444444', 'calldata': '', 'msg.value': '0x0'}
+    {'type': 'create', 'structLogsStart': 3, 'addr': '0x5555555555555555555555555555555555555555', 'calldata': '6080604052'}
+      {'type': 'delegatecall', 'addr': '0x6666666666666666666666666666666666666666', 'gas': 0}
+    {'addr': '0x7777777777777777777777777777777777777777', 'msg.value': '0x152d02c7e14af6800000'}

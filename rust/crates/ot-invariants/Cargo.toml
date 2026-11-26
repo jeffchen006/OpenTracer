@@ -1,0 +1,13 @@
+[package]
+name = "ot-invariants"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# arbitrary_precision: uint256 values in Python dicts are exact ints (ot-parser enables it too).
+serde_json = { workspace = true, features = ["arbitrary_precision"] }
+thiserror.workspace = true
+num-bigint = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+ot-core.workspace = true

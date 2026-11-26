@@ -1,0 +1,2 @@
+exit
+timeLockInfer: enterFuncs and exitFuncs overlap

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/zdata/zhiychen/OpenTracer/rust/scripts/fetch_mainnet.py", line 76, in main
+    d = fe.getTrace(tx, FullTrace=False)
+  File "/tmp/claude-666461/ot-legacy/fetchPackage/fetchTrace.py", line 250, in getTrace
+    result_dict = self.cookResult(result, FullTrace=FullTrace)
+  File "/tmp/claude-666461/ot-legacy/fetchPackage/fetchTrace.py", line 264, in cookResult
+    structLog_dict_copy = self.pruneStructLog(structLog_dict, lastOpcode[depth], FullTrace=FullTrace)
+  File "/tmp/claude-666461/ot-legacy/fetchPackage/fetchTrace.py", line 69, in pruneStructLog
+    len1 = self.stackCarpenter.opcode2InputStackLength(structLog_copy["op"])
+  File "/tmp/claude-666461/ot-legacy/fetchPackage/StackCarpenter.py", line 125, in opcode2InputStackLength
+    sys.exit("Opcode {} not found in opcode2InputStackLength!!".format(opcode))
+SystemExit: Opcode TSTORE not found in opcode2InputStackLength!!

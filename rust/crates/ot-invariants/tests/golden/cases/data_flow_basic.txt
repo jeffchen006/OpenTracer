@@ -1,0 +1,57 @@
+{'name': 'getReserves', 'outputs': [0], 'pc': 601, 'outputTypes': ['uint112'], 'addr': '0xabc0000000000000000000000000000000008888', 'inputs': []}
+random
+{'name': 'getReserves', 'outputs': [1], 'pc': 601, 'outputTypes': ['uint112'], 'addr': '0xabc0000000000000000000000000000000008888', 'inputs': []}
+random
+{'name': 'getReserves', 'outputs': [2], 'pc': 601, 'outputTypes': ['uint112'], 'addr': '0xabc0000000000000000000000000000000008888', 'inputs': []}
+random
+{'name': 'getReserves', 'outputs': [3], 'pc': 601, 'outputTypes': ['uint112'], 'addr': '0xabc0000000000000000000000000000000008888', 'inputs': []}
+random
+{'name': 'getReserves', 'outputs': [4], 'pc': 601, 'outputTypes': ['uint112'], 'addr': '0xabc0000000000000000000000000000000008888', 'inputs': []}
+random
+==invariant map: 
+{ 'callvalue': {},
+  'dataFlow': { 'withdraw_withdraw': { 301: [ ( 'msg.data',
+                                                36,
+                                                68,
+                                                12157665459056928801,
+                                                301),
+                                              ( 12157665459056928801,
+                                                984770902183611232881)],
+                                       500: [ ('SELFBALANCE', '0x5', 500),
+                                              (5, 9)],
+                                       501: [('BALANCE', 9, 501), (5, 9)],
+                                       600: [ { 'addr': '0xabc0000000000000000000000000000000008888',
+                                                'inputs': [],
+                                                'name': 'totalSupply',
+                                                'outputTypes': ['uint256'],
+                                                'outputs': [1000000],
+                                                'pc': 600},
+                                              (1000000, 1000004)],
+                                       601: [ { 'addr': '0xabc0000000000000000000000000000000008888',
+                                                'inputs': [],
+                                                'name': 'getReserves',
+                                                'outputTypes': ['uint112'],
+                                                'outputs': [0],
+                                                'pc': 601},
+                                              (0, 4)]}},
+  'mapping': {}}
+Interpretation of the above invariant map: 
+For the invariant mapping:
+For the invariant callvalue:
+For the invariant dataFlow:
+	It can be applied to function withdraw_withdraw:
+		For Data Source read from pc = 301
+			with lowerbound = 12157665459056928801
+			with upperbound = 984770902183611232881
+		For Data Source read from pc = 500
+			with lowerbound = 5
+			with upperbound = 9
+		For Data Source read from pc = 501
+			with lowerbound = 5
+			with upperbound = 9
+		For Data Source read from pc = 600
+			with lowerbound = 1000000
+			with upperbound = 1000004
+		For Data Source read from pc = 601
+			with lowerbound = 0
+			with upperbound = 4

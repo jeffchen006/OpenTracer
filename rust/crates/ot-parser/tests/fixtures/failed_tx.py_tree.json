@@ -1,0 +1,20 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0x1778bb94e892003f2ac00322bcf079c3e21078d2be50d29b73f2c63cb4c93f84",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24",
+  "status": "reverted"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "firstCall",
+    "structLogsStart": -1,
+    "addr": "0xaaaa00000000000000000000000000000000000a",
+    "calldata": "0x",
+    "msg.value": "0x0"
+   },
+   "internalCalls": []
+  }
+ ]
+}

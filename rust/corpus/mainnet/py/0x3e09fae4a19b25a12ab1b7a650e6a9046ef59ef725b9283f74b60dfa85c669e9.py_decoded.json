@@ -1,0 +1,60 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0x3e09fae4a19b25a12ab1b7a650e6a9046ef59ef725b9283f74b60dfa85c669e9",
+  "origin": "0xfec3406b47b36fff42b97a300ccba6729ca7c169"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "firstCall",
+    "structLogsStart": -1,
+    "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "calldata": "0x095ea7b3000000000000000000000000709de0b97e369661c99ad54f2b858139897d3dba0000000000000000000000000000000000000000000000000000000000000000",
+    "msg.value": "0x0",
+    "sload/sstore": [
+     [
+      "sload",
+      "0xa",
+      "0x0",
+      2961,
+      80
+     ],
+     [
+      "sstore",
+      "0x33d7b4ca52ef1eeee7b45f396c0e3b67704fa9318e57c449f062b5e857964262",
+      "0x0",
+      8512,
+      166
+     ]
+    ],
+    "structLogsEnd": 205,
+    "gasEnd": 3349,
+    "Selector": "0x095ea7b3",
+    "Raw returnvalue": "",
+    "Raw calldata": "095EA7B3000000000000000000000000709DE0B97E369661C99AD54F2B858139897D3DBA0000000000000000000000000000000000000000000000000000000000000000",
+    "name": "fallback",
+    "sload/sstore_decoded": [
+     [
+      "sload",
+      "0xa",
+      "0x0",
+      2961,
+      80
+     ],
+     [
+      "sstore",
+      [
+       "926e9c6166581541e71ebf2f464c062ca6678b32fc7f9a4535578231ef255710",
+       "000000000000000000000000709de0b97e369661c99ad54f2b858139897d3dba"
+      ],
+      "0x0",
+      8512,
+      166
+     ]
+    ]
+   },
+   "internalCalls": []
+  }
+ ]
+}

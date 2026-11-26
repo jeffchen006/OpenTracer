@@ -1,0 +1,4 @@
+==invariant list: 
+{'NonReentrantLocks': True}
+Interpretation of the above invariant map: 
+re-entrancy guard can be applied

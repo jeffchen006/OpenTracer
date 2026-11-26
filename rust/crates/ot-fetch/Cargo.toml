@@ -5,6 +5,20 @@ edition.workspace = true
 
 [dependencies]
 ot-core.workspace = true
+ot-tracker.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 anyhow.workspace = true
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "process", "sync"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+flate2 = "1"
+toml = "0.8"
+toml_edit = "0.22"
+tiny-keccak = { version = "2", features = ["keccak"] }
+rand = "0.8"
+
+[dev-dependencies]
+ot-viz.workspace = true
+wiremock = "0.6"
+tempfile = "3"

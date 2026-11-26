@@ -1,0 +1,32 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0xc36833317db30108f1d0d40a55243f0ffc5621837fd4b7e218eb2e420a9ce660",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "create",
+    "structLogsStart": -1,
+    "addr": "0xaaaa00000000000000000000000000000000000a",
+    "calldata": "0x6080",
+    "sload/sstore": [
+     [
+      "sstore",
+      "0x0",
+      "0x1",
+      6,
+      4
+     ]
+    ],
+    "structLogsEnd": 7,
+    "gasEnd": 2999979,
+    "Selector": "",
+    "Raw returnvalue": "6000",
+    "Raw calldata": ""
+   },
+   "internalCalls": []
+  }
+ ]
+}

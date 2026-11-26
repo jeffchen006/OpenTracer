@@ -1,0 +1,53 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0x349381c1447d5247c9d0360cc20f41aad457c7bc52b37ccddf7c1b1db59b462d",
+  "status": "0x2",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "delegatecall",
+    "structLogsStart": 16,
+    "gas": 68985,
+    "addr": "0xb650eb28d35691dd1bd481325d40e65273844f9b",
+    "msg.sender": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24",
+    "retOffset": "0x0",
+    "retLength": "0x20",
+    "proxy": "0x0000000000085d4780b73119b644ae5ecd22b376",
+    "sstore": [
+     [
+      "0xd0d5ab6396a7546ff8fd2ace4291181e66a87c625f7c7a692a26032f794550e",
+      "0x0",
+      232
+     ],
+     [
+      "0xec01746e8e90bd328487896e4a321e712fca6dc8e63894b574abdd7f604679cc",
+      "0x6d65d13dabfeccdc8c",
+      276
+     ]
+    ],
+    "structLogsEnd": 87,
+    "gasEnd": 2999739,
+    "name": "transfer",
+    "Selector": "0xa9059cbb",
+    "Decoded returnvalue types": [
+     "bool"
+    ],
+    "Decoded returnvalue": [
+     true
+    ],
+    "Decoded calldata types": [
+     "address",
+     "uint256"
+    ],
+    "Decoded calldata": [
+     "0x830eba02481b20f07cbb988312e23f3ade93cc1e",
+     2018031817111227915404
+    ]
+   },
+   "internalCalls": []
+  }
+ ]
+}

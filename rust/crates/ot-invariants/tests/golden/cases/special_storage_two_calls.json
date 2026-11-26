@@ -1,0 +1,139 @@
+{
+ "module": "specialStorage",
+ "func": "inferSpecialStorage",
+ "args": [
+  [
+   [
+    "0xabc0000000000000000000000000000000003333",
+    [
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000001",
+      []
+     ]
+    ]
+   ]
+  ]
+ ],
+ "services": {
+  "abi": {
+   "0x5e181bdde2fa8af7265cb3124735e9a13779c021": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ],
+   "0xabc0000000000000000000000000000000003333": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

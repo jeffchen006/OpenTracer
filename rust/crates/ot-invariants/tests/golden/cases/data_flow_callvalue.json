@@ -1,0 +1,174 @@
+{
+ "module": "dataFlowInfer",
+ "func": "inferDataFlows",
+ "args": [
+  [
+   [
+    "0xabc0000000000000000000000000000000001111",
+    [
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000258",
+      {
+       "sources": [
+        "msg.value"
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "mint",
+        "targetFuncType": "deposit",
+        "msg.value": "0x5"
+       }
+      }
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000259",
+      {
+       "sources": [
+        "msg.value"
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "mint",
+        "targetFuncType": "deposit",
+        "msg.value": "0x6"
+       }
+      }
+     ],
+     [
+      "0x000000000000000000000000000000000000000000000000000000000000025a",
+      {
+       "sources": [
+        "msg.value"
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "mint",
+        "targetFuncType": "deposit",
+        "msg.value": "0x7"
+       }
+      }
+     ]
+    ]
+   ]
+  ],
+  [],
+  []
+ ],
+ "services": {
+  "abi": {
+   "0x85ca13d8496b2d22d6518faeb524911e096dd7e0": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "swap",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "address"
+      },
+      {
+       "name": "a2",
+       "type": "uint256[]"
+      },
+      {
+       "name": "a3",
+       "type": "uint256"
+      }
+     ]
+    }
+   ],
+   "0xabc0000000000000000000000000000000001111": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "swap",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "address"
+      },
+      {
+       "name": "a2",
+       "type": "uint256[]"
+      },
+      {
+       "name": "a3",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  },
+  "type_length": {
+   "uint256": 32,
+   "address": 32,
+   "uint256[]": 32
+  }
+ }
+}

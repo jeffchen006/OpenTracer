@@ -1,21 +1,35 @@
-//! Complete EVM opcode table (Frontier .. Prague/Osaka, incl. EOF opcodes).
+//! Complete EVM opcode table (Frontier .. Osaka/Amsterdam, plus EOF opcodes).
 //! Single source of truth for stack arity used by every other crate.
 
 use serde::{Deserialize, Serialize};
 
-/// Hard fork that introduced the opcode.
+/// EVM hard fork, in activation order (Ord = chronological).
+/// See `crate::fork` for schedules and auto-detection.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 pub enum Fork {
     Frontier,
     Homestead,
+    TangerineWhistle,
+    SpuriousDragon,
     Byzantium,
     Constantinople,
+    Petersburg,
     Istanbul,
+    MuirGlacier,
+    Berlin,
     London,
+    ArrowGlacier,
+    GrayGlacier,
+    /// The Merge.
     Paris,
     Shanghai,
     Cancun,
-    Osaka, // EOF (EIP-7692) opcodes
+    Prague,
+    /// Fusaka (execution layer: Osaka).
+    Osaka,
+    Amsterdam,
+    /// EOF (EIP-7692): specified but not activated on mainnet (dropped from Osaka).
+    Eof,
 }
 
 /// Static info for one opcode.
@@ -103,6 +117,7 @@ const fn build_table() -> [Option<OpInfo>; 256] {
     t[0x48] = op!(0x48, "BASEFEE", 0, 1, London);
     t[0x49] = op!(0x49, "BLOBHASH", 1, 1, Cancun);
     t[0x4a] = op!(0x4a, "BLOBBASEFEE", 0, 1, Cancun);
+    t[0x4b] = op!(0x4b, "SLOTNUM", 0, 1, Amsterdam); // EIP-7843
     t[0x50] = op!(0x50, "POP", 1, 0, Frontier);
     t[0x51] = op!(0x51, "MLOAD", 1, 1, Frontier);
     t[0x52] = op!(0x52, "MSTORE", 2, 0, Frontier);
@@ -125,33 +140,33 @@ const fn build_table() -> [Option<OpInfo>; 256] {
     t[0xa2] = op!(0xa2, "LOG2", 4, 0, Frontier);
     t[0xa3] = op!(0xa3, "LOG3", 5, 0, Frontier);
     t[0xa4] = op!(0xa4, "LOG4", 6, 0, Frontier);
-    // EOF (EIP-7692 / Osaka). DATALOADN, RJUMP*, CALLF etc. take immediates.
-    t[0xd0] = op!(0xd0, "DATALOAD", 1, 1, Osaka);
-    t[0xd1] = op!(0xd1, "DATALOADN", 0, 1, Osaka, imm 2);
-    t[0xd2] = op!(0xd2, "DATASIZE", 0, 1, Osaka);
-    t[0xd3] = op!(0xd3, "DATACOPY", 3, 0, Osaka);
-    t[0xe0] = op!(0xe0, "RJUMP", 0, 0, Osaka, imm 2);
-    t[0xe1] = op!(0xe1, "RJUMPI", 1, 0, Osaka, imm 2);
-    t[0xe2] = op!(0xe2, "RJUMPV", 1, 0, Osaka, imm 1); // variable-length table
-    t[0xe3] = op!(0xe3, "CALLF", 0, 0, Osaka, imm 2); // arity from type section
-    t[0xe4] = op!(0xe4, "RETF", 0, 0, Osaka);
-    t[0xe5] = op!(0xe5, "JUMPF", 0, 0, Osaka, imm 2);
-    t[0xe6] = op!(0xe6, "DUPN", 0, 1, Osaka, imm 1); // real arity n+1 -> n+2
-    t[0xe7] = op!(0xe7, "SWAPN", 0, 0, Osaka, imm 1);
-    t[0xe8] = op!(0xe8, "EXCHANGE", 0, 0, Osaka, imm 1);
-    t[0xec] = op!(0xec, "EOFCREATE", 4, 1, Osaka, imm 1);
-    t[0xee] = op!(0xee, "RETURNCONTRACT", 2, 0, Osaka, imm 1);
+    // EOF (EIP-7692, not activated). DUPN/SWAPN/EXCHANGE are legacy EIP-8024 (Amsterdam). DATALOADN, RJUMP*, CALLF etc. take immediates.
+    t[0xd0] = op!(0xd0, "DATALOAD", 1, 1, Eof);
+    t[0xd1] = op!(0xd1, "DATALOADN", 0, 1, Eof, imm 2);
+    t[0xd2] = op!(0xd2, "DATASIZE", 0, 1, Eof);
+    t[0xd3] = op!(0xd3, "DATACOPY", 3, 0, Eof);
+    t[0xe0] = op!(0xe0, "RJUMP", 0, 0, Eof, imm 2);
+    t[0xe1] = op!(0xe1, "RJUMPI", 1, 0, Eof, imm 2);
+    t[0xe2] = op!(0xe2, "RJUMPV", 1, 0, Eof, imm 1); // variable-length table
+    t[0xe3] = op!(0xe3, "CALLF", 0, 0, Eof, imm 2); // arity from type section
+    t[0xe4] = op!(0xe4, "RETF", 0, 0, Eof);
+    t[0xe5] = op!(0xe5, "JUMPF", 0, 0, Eof, imm 2);
+    t[0xe6] = op!(0xe6, "DUPN", 0, 1, Amsterdam, imm 1); // real arity n+1 -> n+2
+    t[0xe7] = op!(0xe7, "SWAPN", 0, 0, Amsterdam, imm 1);
+    t[0xe8] = op!(0xe8, "EXCHANGE", 0, 0, Amsterdam, imm 1);
+    t[0xec] = op!(0xec, "EOFCREATE", 4, 1, Eof, imm 1);
+    t[0xee] = op!(0xee, "RETURNCONTRACT", 2, 0, Eof, imm 1);
     t[0xf0] = op!(0xf0, "CREATE", 3, 1, Frontier);
     t[0xf1] = op!(0xf1, "CALL", 7, 1, Frontier);
     t[0xf2] = op!(0xf2, "CALLCODE", 7, 1, Frontier);
     t[0xf3] = op!(0xf3, "RETURN", 2, 0, Frontier, term);
     t[0xf4] = op!(0xf4, "DELEGATECALL", 6, 1, Homestead);
     t[0xf5] = op!(0xf5, "CREATE2", 4, 1, Constantinople);
-    t[0xf7] = op!(0xf7, "RETURNDATALOAD", 1, 1, Osaka);
-    t[0xf8] = op!(0xf8, "EXTCALL", 4, 1, Osaka);
-    t[0xf9] = op!(0xf9, "EXTDELEGATECALL", 3, 1, Osaka);
+    t[0xf7] = op!(0xf7, "RETURNDATALOAD", 1, 1, Eof);
+    t[0xf8] = op!(0xf8, "EXTCALL", 4, 1, Eof);
+    t[0xf9] = op!(0xf9, "EXTDELEGATECALL", 3, 1, Eof);
     t[0xfa] = op!(0xfa, "STATICCALL", 6, 1, Byzantium);
-    t[0xfb] = op!(0xfb, "EXTSTATICCALL", 3, 1, Osaka);
+    t[0xfb] = op!(0xfb, "EXTSTATICCALL", 3, 1, Eof);
     t[0xfd] = op!(0xfd, "REVERT", 2, 0, Byzantium, term);
     t[0xfe] = op!(0xfe, "INVALID", 0, 0, Frontier, term);
     t[0xff] = op!(0xff, "SELFDESTRUCT", 1, 0, Frontier, term);

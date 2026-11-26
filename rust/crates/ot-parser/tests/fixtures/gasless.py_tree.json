@@ -1,0 +1,3 @@
+{
+ "python_error": "UnboundLocalError(\"local variable 'offset' referenced before assignment\")"
+}

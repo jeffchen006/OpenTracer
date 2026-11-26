@@ -1,0 +1,9 @@
+==invariant map: 
+{ 'callvalue': {},
+  'dataFlow': {},
+  'mapping': { 'borrow_withdraw': { 700: ( 1000000000000000000,
+                                           3000000000000000000)}}}
+Interpretation of the above invariant map: 
+For the invariant mapping:
+	It can be applied to function borrow_withdraw:
+		For Data Source read from pc = 700

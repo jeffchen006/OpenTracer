@@ -1,0 +1,13 @@
+now tracking contract:  0xac940c4f915c2ff16b2028de6cc729e0979c66da
+PY_REF EXCEPTION
+Traceback (most recent call last):
+  File "/zdata/zhiychen/OpenTracer/rust/scripts/py_ref.py", line 137, in main
+    t.decodeABIStorage(temp["structLogs"])
+  File "/tmp/claude-666461/ot-legacy/parserPackage/traceTree.py", line 316, in decodeABIStorage
+    child.decodeABIStorage(structLogs)
+  File "/tmp/claude-666461/ot-legacy/parserPackage/traceTree.py", line 387, in decodeABIStorage
+    aTracker.stackTrack(structLogs[ii], nextStructLog = structLogs[ii + 1], info = self.info)
+  File "/tmp/claude-666461/ot-legacy/trackerPackage/tracker.py", line 1022, in stackTrack
+    raise Exception("Unknown opcode: " + opcode)
+Exception: Unknown opcode: MCOPY
+

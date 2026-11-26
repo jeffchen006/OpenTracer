@@ -1,0 +1,39 @@
+[Meta Info]  TxHash: 0xccfdc256a530e2ea5f1a9f8d6db3f27496c77eeb70bed8d863a5d76d6e07c3f2   tx.origin: 0x54eae1fe03d485e6b070cdaea382aceb0570a3be
+    [CALL] { value:0.00e+00 } 0x81d40f21f12a8f0e3252bccb954d722d4c464b64.0x4f1ef286() -> 1
+      [sload] 0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc: 0xa30c41865729c248067704d4db9f38385cbe1186
+        [DELEGATECALL] { gas:161708, value:0.00e+00 } 0xa30c41865729c248067704d4db9f38385cbe1186.0x57ecfd28(4000...0000) -> 1
+          [sload] 0x2: 0x383048265851aa10035bb32b2055632ec4fbb6eb
+          [sload] 0x4: 0x2
+          [sload] 0x4: 0x2
+          [sload] 0xdc8c5912ce922e3db97bfda7f38e25e7e692df1ec7b2274913e0ca9b2517a3d8: 0x2
+          [sload] 0x4: 0x2
+          [sload] 0x28b9ec44a947975a5e169362a10196e192d84cb1f7ea20dd22105a8f3d65d5fb: 0x1
+          [sload] 0x4: 0x2
+          [sload] 0xd775beb61f7af3d095c6d604f2feeade1abc68ae01aac0af8a826693fc61a701: 0x0
+          [sstore] 0xd775beb61f7af3d095c6d604f2feeade1abc68ae01aac0af8a826693fc61a701: 0x1
+            [CALL] { gas:105348, value:0.00e+00 } 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d.0x11cffb67(6000...0000) -> 1
+              [sload] 0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc: 0x555e272506c06e7e559d57418563742afe363ec8
+                [DELEGATECALL] { gas:101188, value:0.00e+00 } 0x555e272506c06e7e559d57418563742afe363ec8.0x11cffb67(6000...0000) -> 1
+                  [sload] 0xe7513fcd4f864b78baf560f46c15980b6aa41b90911efc4ce7454b83cce613b1: 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d
+                  [sload] 0x19: 0xfd78ee919681417d192449715b2594ab58f5d002
+                  [sload] 0x19: 0xfd78ee919681417d192449715b2594ab58f5d002
+                    [CALL] { gas:84178, value:0.00e+00 } 0xfd78ee919681417d192449715b2594ab58f5d002.0xd54de06f(6000...efb0) -> a0b8...eb48
+                      [sload] 0x5: 0x4e898cee7c5809a63de0ef745177a9bb82feac69
+                      [sload] 0x7: 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d
+                      [sload] 0x7: 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d
+                      [sload] 0x4fc648e708d8f69cd7ac3668ac52a76237ca386ea913760840ac4e7cea226778: 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48
+                        [CALL] { gas:72766, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.0x40c10f19(5a93...efb0) -> 1
+                          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+                          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+                            [DELEGATECALL] { gas:66886, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.0x40c10f19(5a93...efb0) -> 1
+                              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+                              [sload] 0x3f41e752e1c4a4e44cddf688af1f98931cb3d49ca2cf4bd78768170dbeeaec1c: 0x1
+                              [sload] 0xd7b9b4619343c80beb6c26723a8517997aa206a680ec3c96040441c7a04f978a: 0xacb92a
+                              [sload] 0x1778ff657afc8a5f127618d018f8f532e26b4d6c1d4520e391d9867f99e7ce97: 0x0
+                              [sload] 0xd0fdd34f7e752e5fb7084dbe981ba7a80bdf22949db972951219922ff51060c2: 0x1c351e0af5687
+                              [sload] 0xb: 0xa03f73f78167f4
+                              [sstore] 0xb: 0xa03f77600757a4
+                              [sload] 0x1778ff657afc8a5f127618d018f8f532e26b4d6c1d4520e391d9867f99e7ce97: 0x0
+                              [sload] 0x1778ff657afc8a5f127618d018f8f532e26b4d6c1d4520e391d9867f99e7ce97: 0x0
+                              [sstore] 0x1778ff657afc8a5f127618d018f8f532e26b4d6c1d4520e391d9867f99e7ce97: 0x36885efb0
+                              [sstore] 0xd0fdd34f7e752e5fb7084dbe981ba7a80bdf22949db972951219922ff51060c2: 0x1c34e782966d7

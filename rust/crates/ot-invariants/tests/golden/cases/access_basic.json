@@ -1,0 +1,413 @@
+{
+ "module": "accessControlInfer",
+ "func": "inferAccessControl",
+ "args": [
+  [
+   [
+    "0xabc0000000000000000000000000000000001111",
+    [
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006aaa4",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000d5548",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000001",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006bbb5",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000d6659",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000002",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006ccc6",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000d776a",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        },
+        {
+         "name": "fallback",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0xABCDEF01"
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000003",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006aaa4",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000d887b",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000004",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006bbb5",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000d998c",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000005",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006ccc6",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000daa9d",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000006",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006aaa4",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000dbbae",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        }
+       ]
+      ]
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000007",
+      [
+       [
+        {
+         "name": "deposit",
+         "msg.sender": "0xabc000000000000000000000000000000006bbb5",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdraw",
+         "msg.sender": "0xabc00000000000000000000000000000000dccbf",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "withdrawTo",
+         "msg.sender": "0xabc000000000000000000000000000000013ffec",
+         "Selector": "0x12345678"
+        },
+        {
+         "name": "balanceOf",
+         "msg.sender": "0xabc0000000000000000000000000000000001111",
+         "Selector": "0x12345678"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "staticcall"
+        },
+        {
+         "msg.sender": "0xabc0000000000000000000000000000000005555",
+         "type": "delegatecall",
+         "structLogsStart": 10,
+         "structLogsEnd": 25
+        }
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "services": {
+  "abi": {
+   "0xabc0000000000000000000000000000000001111": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  },
+  "tx_details": {
+   "0x0000000000000000000000000000000000000000000000000000000000000000": {
+    "from": "0xABC000000000000000000000000000000006AAA4"
+   },
+   "0x0000000000000000000000000000000000000000000000000000000000000001": {
+    "from": "0xABC000000000000000000000000000000006BBB5"
+   },
+   "0x0000000000000000000000000000000000000000000000000000000000000002": {
+    "from": "0xABC000000000000000000000000000000006CCC6"
+   },
+   "0x0000000000000000000000000000000000000000000000000000000000000003": {
+    "from": "0xABC000000000000000000000000000000006AAA4"
+   },
+   "0x0000000000000000000000000000000000000000000000000000000000000004": {
+    "from": "0xABC000000000000000000000000000000006BBB5"
+   },
+   "0x0000000000000000000000000000000000000000000000000000000000000005": {
+    "from": "0xABC000000000000000000000000000000006CCC6"
+   },
+   "0x0000000000000000000000000000000000000000000000000000000000000006": {
+    "from": "0xABC000000000000000000000000000000006AAA4"
+   },
+   "0x0000000000000000000000000000000000000000000000000000000000000007": {
+    "from": "0xABC000000000000000000000000000000006BBB5"
+   }
+  },
+  "func_sig_map": {
+   "0xabc0000000000000000000000000000000001111": {
+    "0xabcdef01": [
+     "withdrawTo",
+     [],
+     [],
+     false
+    ]
+   }
+  }
+ }
+}

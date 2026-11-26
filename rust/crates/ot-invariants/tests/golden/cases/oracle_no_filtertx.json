@@ -1,0 +1,10 @@
+{
+ "module": "oracleControl",
+ "func": "inferOracleRange",
+ "args": [
+  [
+   "CheeseBank_1"
+  ]
+ ],
+ "services": {}
+}

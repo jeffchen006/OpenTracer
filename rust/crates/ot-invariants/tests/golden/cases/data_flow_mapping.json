@@ -1,0 +1,201 @@
+{
+ "module": "dataFlowInfer",
+ "func": "inferDataFlows",
+ "args": [
+  [
+   [
+    "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+    [
+     [
+      "0x00000000000000000000000000000000000000000000000000000000000001f4",
+      {
+       "sources": [
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "Mapping",
+         "0000000000000000000000000000000000000000000000000000000000000019",
+         "CALLER",
+         "0xde0b6b3a7640000",
+         700
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "borrow",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x00000000000000000000000000000000000000000000000000000000000001f5",
+      {
+       "sources": [
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "Mapping",
+         "0000000000000000000000000000000000000000000000000000000000000019",
+         "CALLER",
+         "0x1bc16d674ec80000",
+         700
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "borrow",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ],
+     [
+      "0x00000000000000000000000000000000000000000000000000000000000001f6",
+      {
+       "sources": [
+        [
+         "0x85ca13d8496b2d22d6518faeb524911e096dd7e0",
+         "Mapping",
+         "0000000000000000000000000000000000000000000000000000000000000019",
+         "CALLER",
+         "0x29a2241af62c0000",
+         700
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "borrow",
+        "targetFuncType": "withdraw",
+        "pc": 10,
+        "msg.sender": "0xabc0000000000000000000000000000000001111",
+        "tx.origin": "0xabc0000000000000000000000000000000002222"
+       }
+      }
+     ]
+    ]
+   ]
+  ],
+  [],
+  []
+ ],
+ "services": {
+  "abi": {
+   "0x85ca13d8496b2d22d6518faeb524911e096dd7e0": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "swap",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "address"
+      },
+      {
+       "name": "a2",
+       "type": "uint256[]"
+      },
+      {
+       "name": "a3",
+       "type": "uint256"
+      }
+     ]
+    }
+   ],
+   "0xabc0000000000000000000000000000000001111": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "swap",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "address"
+      },
+      {
+       "name": "a2",
+       "type": "uint256[]"
+      },
+      {
+       "name": "a3",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  },
+  "type_length": {
+   "uint256": 32,
+   "address": 32,
+   "uint256[]": 32
+  }
+ }
+}

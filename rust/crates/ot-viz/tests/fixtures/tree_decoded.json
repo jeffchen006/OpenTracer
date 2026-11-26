@@ -1,0 +1,12 @@
+{"addresses": [],
+ "tree": {"info": {"meta": true, "txHash": "0x01", "origin": "0x02", "status": 1},
+ "internalCalls": [
+  {"info": {"type": "firstCall", "structLogsStart": -1, "addr": "0xaaaa", "calldata": "a9059cbb0000000000000000000000000000000000000000000000000000000000001234", "msg.value": "0x0", "name": "transfer", "decoded calldata": ["0x000000000000000000000000000000000000beef", 1000000000000000000, true], "decoded returnvalue": [true], "Raw returnvalue": "01",
+     "sload/sstore": [["sload", "0x5", "0x0", 1, 2]],
+     "sload/sstore_decoded": [["sload", ["0000000000000000000000000000000000000000000000000000000000000003", "0x000000000000000000000000000000000000beef"], "0x64", 100, 7], ["sstore", "0x5", "0x1", 101, 8]],
+     "weird": {"a": [1, 2.5, null, false, {"b": "it's"}], "c": "q\"x", "d": "both'\"", "e": "tab\there\nnl\\", "f": 1e20, "g": 0.0001, "h": 1.5e-7, "i": -3, "j": [], "k": {}, "l": "üñí", "m": "\u0007"}},
+   "internalCalls": [
+    {"info": {"type": "staticcall", "gas": 30000, "addr": "0xbbbb", "Selector": "0x313ce567", "Raw calldata": "313ce567", "Raw returnvalue": "0000000000000000000000000000000000000000000000000000000000000012"}, "internalCalls": []},
+    {"info": {"type": "call", "gas": 30000, "msg.value": "0x0", "addr": "0xcccc", "name": "approve", "decoded calldata": [], "decoded returnvalue": "0xdeadbeef"}, "internalCalls": []}
+   ]}
+ ]}}

@@ -1,0 +1,2 @@
+[Meta Info]  TxHash: 0xc00d55bb6b8c85439c38baf0c10fcc26b12f0ef56e202cffa0400cdac3c19e93   tx.origin: 0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24
+    [CALL] { value:0.00e+00 } 0xaaaa00000000000000000000000000000000000a.() -> None

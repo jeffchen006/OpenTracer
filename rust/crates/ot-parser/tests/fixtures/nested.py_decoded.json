@@ -1,0 +1,171 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0x4d5b14044d78fbf0c9dd8b9c49e35f09ee5a6f5b1b3b8117b5d0e15c8dd2cb09",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "firstCall",
+    "structLogsStart": -1,
+    "addr": "0xaaaa00000000000000000000000000000000000a",
+    "calldata": "0xa9059cbb000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e00000000000000000000000000000000000000000000000000000000000003e8",
+    "msg.value": "0x0",
+    "sload/sstore": [
+     [
+      "sload",
+      "0x1",
+      "0x64",
+      44,
+      29
+     ],
+     [
+      "sstore",
+      "0x1",
+      "0x63",
+      75,
+      95
+     ]
+    ],
+    "balance": [
+     [
+      "0x830eba02481b20f07cbb988312e23f3ade93cc1e",
+      "0x123",
+      91
+     ]
+    ],
+    "structLogsEnd": 98,
+    "gasEnd": 2999706,
+    "Selector": "0xa9059cbb",
+    "Raw returnvalue": "0000000000000000000000000000000000000000000000000000000000000001",
+    "Raw calldata": "00000000000000000000000000000000830EBA02481B20F07CBB988312E23F3ADE93CC1E00000000000000000000000000000000000000000000000000000000000003E8",
+    "name": "fallback",
+    "sload/sstore_decoded": [
+     [
+      "sload",
+      "0x1",
+      "0x64",
+      44,
+      29
+     ],
+     [
+      "sstore",
+      "0x1",
+      "0x63",
+      75,
+      95
+     ]
+    ]
+   },
+   "internalCalls": [
+    {
+     "info": {
+      "type": "call",
+      "structLogsStart": 31,
+      "gas": 50000,
+      "addr": "0xbbbb00000000000000000000000000000000000b",
+      "msg.value": "0x0",
+      "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+      "retOffset": "0x80",
+      "retLength": "0x20",
+      "Raw calldata": "a9059cbb000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e0000000000000000000000000000000000000000000000000000000000000007",
+      "sload/sstore": [
+       [
+        "sload",
+        "0x2",
+        "0x5",
+        40,
+        58
+       ],
+       [
+        "sstore",
+        "0x2",
+        "0x4",
+        46,
+        62
+       ]
+      ],
+      "selfbalance": [
+       [
+        "0x10",
+        63
+       ]
+      ],
+      "structLogsEnd": 67,
+      "gasEnd": 2999799,
+      "Selector": "0xa9059cbb",
+      "Raw returnvalue": "0000000000000000000000000000000000000000000000000000000000000001",
+      "name": "transfer",
+      "decoded calldata": [
+       "0x830eba02481b20f07cbb988312e23f3ade93cc1e",
+       7
+      ],
+      "decoded returnvalue": [
+       true
+      ],
+      "sload/sstore_decoded": [
+       [
+        "sload",
+        "0x2",
+        "0x5",
+        40,
+        58
+       ],
+       [
+        "sstore",
+        "0x2",
+        "0x4",
+        46,
+        62
+       ]
+      ]
+     },
+     "internalCalls": []
+    },
+    {
+     "info": {
+      "type": "staticcall",
+      "structLogsStart": 68,
+      "gas": 50000,
+      "addr": "0xcccc00000000000000000000000000000000000c",
+      "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+      "retOffset": "0xa0",
+      "retLength": "0x20",
+      "Raw calldata": "70a08231000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e",
+      "sload/sstore": [
+       [
+        "sload",
+        "0x3",
+        "0x99",
+        26,
+        85
+       ]
+      ],
+      "structLogsEnd": 89,
+      "gasEnd": 2999733,
+      "Selector": "0x70a08231",
+      "Raw returnvalue": "0000000000000000000000000000000000000000000000000000000000000099",
+      "name": "balanceOf",
+      "decoded calldata": [
+       "0x830eba02481b20f07cbb988312e23f3ade93cc1e"
+      ],
+      "decoded returnvalue": [
+       153
+      ],
+      "sload/sstore_decoded": [
+       [
+        "sload",
+        "0x3",
+        "0x99",
+        26,
+        85
+       ]
+      ]
+     },
+     "internalCalls": []
+    }
+   ]
+  }
+ ]
+}

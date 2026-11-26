@@ -1,0 +1,31 @@
+====== benchmark CheeseBank_1: 
+==data map:
+0x833e440332caa07597a5116fbb6163f0e15f743d+getUnderlyingPrice+['0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f']
+[1000000000000000000, 1000000000000000000, 900000000000000000, 900000000000000000, 1000000000000000001, 1000000000000000001]
+0x833e440332caa07597a5116fbb6163f0e15f743d+getUnderlyingPrice+['0x5e181bdde2fa8af7265cb3124735e9a13779c021']
+[1000000000000000000, 900000000000000002, 1000000000000000004]
+==invariant map: 
+{ "0x833e440332caa07597a5116fbb6163f0e15f743d+getUnderlyingPrice+['0x5e181bdde2fa8af7265cb3124735e9a13779c021']": ( 900000000000000002,
+                                                                                                                    1000000000000000004),
+  "0x833e440332caa07597a5116fbb6163f0e15f743d+getUnderlyingPrice+['0x5e181bdde2fa8af7265cb3124735e9a13779c021']-ratio": ( -0.1111111111111111,
+                                                                                                                          0.1),
+  "0x833e440332caa07597a5116fbb6163f0e15f743d+getUnderlyingPrice+['0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f']": ( 900000000000000000,
+                                                                                                                    1000000000000000001),
+  "0x833e440332caa07597a5116fbb6163f0e15f743d+getUnderlyingPrice+['0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f']-ratio": ( -0.1111111111111111,
+                                                                                                                          0.1)}
+5000000000000000000 > 1000000000000000001
+0.8 > 0.1
+-4.0 < -0.1111111111111111
+1000000000000000005 > 1000000000000000004
+Successfully stops the exploit using oracle range
+3 < 900000000000000000
+Successfully stops the exploit using oracle deviation
+-3.333333333333333e+17 < -0.1111111111111111
+Successfully stops the exploit using oracle range
+3 < 900000000000000000
+Successfully stops the exploit using oracle range
+9 < 900000000000000002
+Successfully stops the exploit using oracle deviation
+-1.111111111111111e+17 < -0.1111111111111111
+exploitTx:  0x00000000000000000000000000000000000000000000000000000000000002C2
+FPMap: 

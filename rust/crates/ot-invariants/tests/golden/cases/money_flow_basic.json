@@ -1,0 +1,291 @@
+{
+ "module": "moneyFlowInfer",
+ "func": "inferMoneyFlows",
+ "args": [
+  [
+   [
+    "0xabc0000000000000000000000000000000001111",
+    [
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000064",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         1000000000000000000000,
+         77
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "deposit",
+        "targetFuncType": "deposit",
+        "pc": 1000,
+        "value": 1000000000000000000000
+       }
+      }
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000065",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         500000000000000000000,
+         77
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 1001,
+        "value": "0x1b1ae4d6e2ef500000",
+        "sstore": [
+         "transferFrom",
+         [
+          "0x1",
+          "0x0"
+         ],
+         [
+          "0x2",
+          "0x21e19e0c9bab2400000"
+         ]
+        ]
+       }
+      }
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000066",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         3,
+         77
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "deposit",
+        "targetFuncType": "deposit",
+        "pc": 1002,
+        "value": 3
+       }
+      }
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000067",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         1180591620717411303425,
+         77
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 1000,
+        "value": "0x400000000000000001",
+        "sstore": [
+         "transfer",
+         [
+          "0x1",
+          "0x21e19e0c9bab2400000"
+         ],
+         [
+          "0x2",
+          "0x9"
+         ]
+        ]
+       }
+      }
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000068",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         77,
+         77
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "deposit",
+        "targetFuncType": "deposit",
+        "pc": 1001,
+        "value": 77
+       }
+      }
+     ],
+     [
+      "0x0000000000000000000000000000000000000000000000000000000000000069",
+      {
+       "sources": [
+        [
+         "msg.data",
+         4,
+         36,
+         1000000000000000000,
+         77
+        ]
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "withdraw",
+        "targetFuncType": "withdraw",
+        "pc": 1002,
+        "value": "0xde0b6b3a7640000"
+       }
+      }
+     ],
+     [
+      "0x00000000000000000000000000000000000000000000000000000000000000c8",
+      {
+       "sources": [
+        "msg.value"
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "mint",
+        "targetFuncType": "deposit",
+        "msg.value": "0x64"
+       }
+      }
+     ],
+     [
+      "0x00000000000000000000000000000000000000000000000000000000000000c9",
+      {
+       "sources": [
+        "msg.value"
+       ],
+       "children": [
+        null
+       ],
+       "metaData": {
+        "targetFunc": "mint",
+        "targetFuncType": "deposit",
+        "msg.value": 5
+       }
+      }
+     ],
+     [
+      "0x30fd944ddd5a68a9ab05048a243b852daf5f707e0448696b172cea89e757f4e5",
+      {
+       "sources": [],
+       "children": [],
+       "metaData": {}
+      }
+     ]
+    ]
+   ]
+  ],
+  "0xabc000000000000000000000000000000002ccca",
+  "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+ ],
+ "services": {
+  "abi": {
+   "0xabc0000000000000000000000000000000001111": [
+    {
+     "type": "function",
+     "name": "deposit",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "withdraw",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    },
+    {
+     "type": "function",
+     "name": "balanceOf",
+     "stateMutability": "view",
+     "inputs": []
+    },
+    {
+     "type": "function",
+     "name": "version",
+     "stateMutability": "pure",
+     "inputs": []
+    },
+    {
+     "type": "event",
+     "name": "Transfer"
+    },
+    {
+     "type": "function",
+     "name": "withdrawTo",
+     "stateMutability": "nonpayable",
+     "inputs": [
+      {
+       "name": "a0",
+       "type": "address"
+      },
+      {
+       "name": "a1",
+       "type": "uint256"
+      }
+     ]
+    }
+   ]
+  },
+  "tx_block": {
+   "0x0000000000000000000000000000000000000000000000000000000000000064": 1000,
+   "0x0000000000000000000000000000000000000000000000000000000000000065": 1000,
+   "0x0000000000000000000000000000000000000000000000000000000000000066": 1001,
+   "0x0000000000000000000000000000000000000000000000000000000000000067": 1001,
+   "0x0000000000000000000000000000000000000000000000000000000000000068": 1002,
+   "0x0000000000000000000000000000000000000000000000000000000000000069": 1002,
+   "0x00000000000000000000000000000000000000000000000000000000000000c8": 1002,
+   "0x00000000000000000000000000000000000000000000000000000000000000c9": 1002
+  },
+  "token_balance": {
+   "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48|0xabc000000000000000000000000000000002ccca|999": 100000000000000000000000
+  }
+ }
+}

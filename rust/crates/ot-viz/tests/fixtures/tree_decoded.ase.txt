@@ -1,0 +1,5 @@
+[Meta Info]  TxHash: 0x01   tx.origin: 0x02
+    [CALL] { value:0.00e+00 } 0xaaaa.transfer(1234) -> 1
+      [sload] 0x5: 0x0
+        [STATICCALL] { gas:30000 } 0xbbbb.0x313ce567() -> 12
+        [CALL] { gas:30000, value:0.00e+00 } 0xcccc.approve() -> None

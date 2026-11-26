@@ -1,0 +1,89 @@
+{
+ "info": {
+  "meta": true,
+  "txHash": "0xa6de185cadd5025ad112692ff4c6e4d195daa4aeca2980b12e73362933d065f2",
+  "origin": "0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24"
+ },
+ "internalCalls": [
+  {
+   "info": {
+    "type": "firstCall",
+    "structLogsStart": -1,
+    "addr": "0xaaaa00000000000000000000000000000000000a",
+    "calldata": "0x",
+    "msg.value": "0x0",
+    "sload/sstore": [
+     [
+      "sload",
+      "0x9",
+      "0x0",
+      3,
+      13
+     ]
+    ],
+    "structLogsEnd": 15,
+    "gasEnd": 2999955,
+    "Selector": "",
+    "Raw returnvalue": "",
+    "Raw calldata": ""
+   },
+   "internalCalls": [
+    {
+     "info": {
+      "type": "call",
+      "structLogsStart": 0,
+      "gas": 50000,
+      "addr": "0xbbbb00000000000000000000000000000000000b",
+      "msg.value": "0x0",
+      "msg.sender": "0xaaaa00000000000000000000000000000000000a",
+      "retOffset": "0x80",
+      "retLength": "0x20",
+      "Raw calldata": "a9059cbb000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e0000000000000000000000000000000000000000000000000000000000000001",
+      "sload/sstore": [
+       [
+        "sstore",
+        "0x5",
+        "0x6",
+        4,
+        3
+       ]
+      ],
+      "structLogsEnd": 11,
+      "gasEnd": 2999967,
+      "Selector": "0xa9059cbb",
+      "Raw returnvalue": ""
+     },
+     "internalCalls": [
+      {
+       "info": {
+        "type": "call",
+        "structLogsStart": 4,
+        "gas": 50000,
+        "addr": "0xcccc00000000000000000000000000000000000c",
+        "msg.value": "0x0",
+        "msg.sender": "0xbbbb00000000000000000000000000000000000b",
+        "retOffset": "0x80",
+        "retLength": "0x20",
+        "Raw calldata": "70a08231000000000000000000000000830eba02481b20f07cbb988312e23f3ade93cc1e",
+        "sload/sstore": [
+         [
+          "sload",
+          "0x1",
+          "0x1",
+          2,
+          6
+         ]
+        ],
+        "structLogsEnd": 8,
+        "gasEnd": 2999976,
+        "Selector": "0x70a08231",
+        "Raw returnvalue": ""
+       },
+       "internalCalls": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

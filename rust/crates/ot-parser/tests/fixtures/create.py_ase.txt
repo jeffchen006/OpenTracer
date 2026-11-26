@@ -1,0 +1,6 @@
+[Meta Info]  TxHash: 0x94a69ce1f5effb50e2d3ea666665dfbac26c73d9403c4adaa22c222bb1c8d92b   tx.origin: 0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24
+    [CALL] { value:0.00e+00 } 0xaaaa00000000000000000000000000000000000a.() -> None
+        [CREATE] { value:5.00e+00 } 0xbbbb00000000000000000000000000000000000b() -> None
+          [sstore] 0x0: 0x1
+        [CREATE2] 0xcccc00000000000000000000000000000000000c.constructor() -> None
+          [sstore] 0x0: 0x2

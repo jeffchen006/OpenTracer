@@ -3,8 +3,20 @@ name = "ot-parser"
 version.workspace = true
 edition.workspace = true
 
+[features]
+default = ["tracking"]
+# Data-flow parts that need ot-tracker (VmtraceParser::track).
+tracking = ["dep:ot-tracker"]
+
 [dependencies]
 ot-core.workspace = true
+ot-tracker = { workspace = true, optional = true }
 serde.workspace = true
-serde_json.workspace = true
+# arbitrary_precision: Python json.dumps writes big ints (uint256 values, gas words) as bare digits.
+serde_json = { workspace = true, features = ["arbitrary_precision"] }
 anyhow.workspace = true
+alloy-dyn-abi = "1"
+alloy-json-abi = "1"
+alloy-primitives = "1"
+ot-viz.workspace = true
+indexmap = { version = "2", features = ["serde"] }

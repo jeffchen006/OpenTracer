@@ -1,0 +1,9 @@
+self.calldataStack:
+
+Key Error: 'calldatasize'  txHash: 0xbb4b3fc2b746877dce70862850602f1d19bd890ab4db47e6b7ee1da1fe578a0d
+PY_REF EXCEPTION
+Traceback (most recent call last):
+  File "/zdata/zhiychen/OpenTracer/rust/scripts/py_ref.py", line 131, in main
+    raise RuntimeError("analyzeOneTxGlobal returned None")
+RuntimeError: analyzeOneTxGlobal returned None
+

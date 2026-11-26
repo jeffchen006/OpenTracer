@@ -1,0 +1,2 @@
+[Meta Info] {Transaction Reverted!} TxHash: 0xe99508e3630a7c75e05dbb2ca7884fd47a1ed16ac7bea79c19257917fd8604a1   tx.origin: 0x24a9f2bfc2207ae5fbbf1da1c630507acbb53606
+    [CALL] { value:0.00e+00 } 0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45(d800...0000) -> None

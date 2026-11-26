@@ -1,0 +1,12 @@
+==invariant map: 
+{ 'checkSameOriginBlock': False,
+  'checkSameSenderBlock': False,
+  'deposit': (5, 120),
+  'withdraw': (49, 170),
+  'withdrawTo': (40, 140)}
+Interpretation of the above invariant map: 
+is the invariant checkSameSenderBlock satisfied? False
+is the invariant checkSameOriginBlock satisfied? False
+For the function deposit, the shortest block gap is 5 and the last call block is 120
+For the function withdrawTo, the shortest block gap is 40 and the last call block is 140
+For the function withdraw, the shortest block gap is 49 and the last call block is 170

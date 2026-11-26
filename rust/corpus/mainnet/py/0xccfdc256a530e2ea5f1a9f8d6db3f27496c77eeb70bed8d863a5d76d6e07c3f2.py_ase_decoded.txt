@@ -1,0 +1,39 @@
+[Meta Info]  TxHash: 0xccfdc256a530e2ea5f1a9f8d6db3f27496c77eeb70bed8d863a5d76d6e07c3f2   tx.origin: 0x54eae1fe03d485e6b070cdaea382aceb0570a3be
+    [CALL] { value:0.00e+00 } 0x81d40f21f12a8f0e3252bccb954d722d4c464b64.fallback() -> 1
+      [sload] 0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc: 0xa30c41865729c248067704d4db9f38385cbe1186
+        [DELEGATECALL] { gas:161708, value:0.00e+00 } 0xa30c41865729c248067704d4db9f38385cbe1186.fallback(4000...0000) -> 1
+          [sload] 0x2: 0x383048265851aa10035bb32b2055632ec4fbb6eb
+          [sload] 0x4: 0x2
+          [sload] 0x4: 0x2
+          [sload] 0x6[ 00000000000000000000000052ed4cbff8dce6a19748043f3240ec03c834bcef ]: 0x2
+          [sload] 0x4: 0x2
+          [sload] 0x6[ 000000000000000000000000725b06f73ff761ef5390e39315e2bfbf60d33f96 ]: 0x1
+          [sload] 0x4: 0x2
+          [sload] 0x1d[ 02d6455588d0f7c9b3ed51957fdffea08d42016050df2530f320b6878a975ea0 ]: 0x0
+          [sstore] 0x1d[ 02d6455588d0f7c9b3ed51957fdffea08d42016050df2530f320b6878a975ea0 ]: 0x1
+            [CALL] { gas:105348, value:0.00e+00 } 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d.fallback(6000...0000) -> 1
+              [sload] 0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc: 0x555e272506c06e7e559d57418563742afe363ec8
+                [DELEGATECALL] { gas:101188, value:0.00e+00 } 0x555e272506c06e7e559d57418563742afe363ec8.fallback(6000...0000) -> 1
+                  [sload] 0x1a[ msg.data[4:36]-0000000000000000000000000000000000000000000000000000000000000006 ]: 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d
+                  [sload] 0x19: 0xfd78ee919681417d192449715b2594ab58f5d002
+                  [sload] 0x19: 0xfd78ee919681417d192449715b2594ab58f5d002
+                    [CALL] { gas:84178, value:0.00e+00 } 0xfd78ee919681417d192449715b2594ab58f5d002.fallback(6000...efb0) -> a0b8...eb48
+                      [sload] 0x5: 0x4e898cee7c5809a63de0ef745177a9bb82feac69
+                      [sload] 0x7: 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d
+                      [sload] 0x7: 0x28b5a0e9c621a5badaa536219b3a228c8168cf5d
+                      [sload] 0x1[ 3c63e800e8fc483db9bb3390458904dea2e35435d40ff8951f5e6844b7f50f2f ]: 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48
+                        [CALL] { gas:72766, value:0.00e+00 } 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.fallback(5a93...efb0) -> 1
+                          [sload] 0x10d6a54a4754c8869d6886b5f5d7fbfa5b4522237ea5c60d11bc4e7a1ff9390b: 0x807a96288a1a408dbc13de2b1d087d10356395d2
+                          [sload] 0x7050c9e0f4ca769c69bd3a8ef740bc37934f8e2c036e5a723fd8ee048ed3f8c3: 0x43506849d7c04f9138d1a2050bbf3a0c054402dd
+                            [DELEGATECALL] { gas:66886, value:0.00e+00 } 0x43506849d7c04f9138d1a2050bbf3a0c054402dd.fallback(5a93...efb0) -> 1
+                              [sload] 0x1: 0x4914f61d25e5c567143774b76edbf4d5109a8566
+                              [sload] 0xc[ CALLER-000000000000000000000000fd78ee919681417d192449715b2594ab58f5d002 ]: 0x1
+                              [sload] 0x9[ CALLER-000000000000000000000000fd78ee919681417d192449715b2594ab58f5d002 ]: 0xacb92a
+                              [sload] 0x9[ msg.data[4:36]-0000000000000000000000005a93c0dd33ea3f8b34b858ddbfea0b88dd6c3c8d ]: 0x0
+                              [sload] 0xd[ CALLER-000000000000000000000000fd78ee919681417d192449715b2594ab58f5d002 ]: 0x1c351e0af5687
+                              [sload] 0xb: 0xa03f73f78167f4
+                              [sstore] 0xb: 0xa03f77600757a4
+                              [sload] 0x9[ msg.data[4:36]-0000000000000000000000005a93c0dd33ea3f8b34b858ddbfea0b88dd6c3c8d ]: 0x0
+                              [sload] 0x9[ msg.data[4:36]-0000000000000000000000005a93c0dd33ea3f8b34b858ddbfea0b88dd6c3c8d ]: 0x0
+                              [sstore] 0x9[ msg.data[4:36]-0000000000000000000000005a93c0dd33ea3f8b34b858ddbfea0b88dd6c3c8d ]: 0x36885efb0
+                              [sstore] 0xd[ CALLER-000000000000000000000000fd78ee919681417d192449715b2594ab58f5d002 ]: 0x1c34e782966d7

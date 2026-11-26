@@ -1,0 +1,719 @@
+{
+ "module": "oracleControl",
+ "func": "inferOracleRange",
+ "args": [
+  [
+   "CheeseBank_1"
+  ]
+ ],
+ "services": {
+  "filter_tx": true,
+  "print_fp_map": true,
+  "category": {
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021": "lending",
+   "0x6046c3Ab74e6cE761d218B9117d5c63200f4b406": "lending"
+  },
+  "paths": {
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021": [
+    [
+     "0x00000000000000000000000000000000000000000000000000000000000002BC",
+     "0x00000000000000000000000000000000000000000000000000000000000002BD",
+     "0x00000000000000000000000000000000000000000000000000000000000002BE",
+     "0x00000000000000000000000000000000000000000000000000000000000002BF",
+     "0x00000000000000000000000000000000000000000000000000000000000002C0",
+     "0x00000000000000000000000000000000000000000000000000000000000002C1",
+     "0x00000000000000000000000000000000000000000000000000000000000002C2",
+     "0x00000000000000000000000000000000000000000000000000000000000002C3"
+    ],
+    null
+   ],
+   "0x6046c3Ab74e6cE761d218B9117d5c63200f4b406": [
+    [],
+    null
+   ]
+  },
+  "exploit_tx": {
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021": "0x00000000000000000000000000000000000000000000000000000000000002C2",
+   "0x6046c3Ab74e6cE761d218B9117d5c63200f4b406": "0x0000000000000000000000000000000000000000000000000000000000000001"
+  },
+  "exists": [],
+  "data_source": {
+   "cache/trainingSet/CheeseBank_1.pickle": [
+    [
+     "0x00000000000000000000000000000000000000000000000000000000000002bc",
+     "0x00000000000000000000000000000000000000000000000000000000000002bd",
+     "0x00000000000000000000000000000000000000000000000000000000000002be",
+     "0x00000000000000000000000000000000000000000000000000000000000002bf"
+    ]
+   ],
+   "cache/testingSet/CheeseBank_1.pickle": [
+    [
+     "0x00000000000000000000000000000000000000000000000000000000000002c0",
+     "0x00000000000000000000000000000000000000000000000000000000000002c1",
+     "0x00000000000000000000000000000000000000000000000000000000000002c2",
+     "0x00000000000000000000000000000000000000000000000000000000000002c3"
+    ]
+   ]
+  },
+  "trace_tree": {
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002bc": [
+    [
+     {
+      "info": {
+       "name": "borrow",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "name": "x",
+         "addr": "0xabc0000000000000000000000000000000001111"
+        },
+        "internalCalls": [
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000000
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x9E30A82E98C17650B4E4CE6C45A9779349073B35",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0x5e181bdde2fa8af7265cb3124735e9a13779c021"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000000
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xdead"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1
+           ]
+          },
+          "internalCalls": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "info": {
+       "name": "repay",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+         "name": "getUnderlyingPrice",
+         "Decoded calldata": [
+          "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+         ],
+         "Decoded returnvalue types": [
+          "uint256"
+         ],
+         "Decoded returnvalue": [
+          1000000000000000000
+         ]
+        },
+        "internalCalls": []
+       }
+      ]
+     }
+    ]
+   ],
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002bd": [
+    []
+   ],
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002be": [
+    [
+     {
+      "info": {
+       "name": "borrow",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "name": "x",
+         "addr": "0xabc0000000000000000000000000000000001111"
+        },
+        "internalCalls": [
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            900000000000000000
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x9E30A82E98C17650B4E4CE6C45A9779349073B35",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0x5e181bdde2fa8af7265cb3124735e9a13779c021"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            900000000000000002
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xdead"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833e440332caa07597a5116fbb6163f0e15f743d",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f",
+            1
+           ]
+          },
+          "internalCalls": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "info": {
+       "name": "repay",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+         "name": "getUnderlyingPrice",
+         "Decoded calldata": [
+          "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+         ],
+         "Decoded returnvalue types": [
+          "uint256"
+         ],
+         "Decoded returnvalue": [
+          900000000000000000
+         ]
+        },
+        "internalCalls": []
+       }
+      ]
+     }
+    ]
+   ],
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002bf": [
+    [
+     {
+      "info": {
+       "name": "borrow",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "name": "x",
+         "addr": "0xabc0000000000000000000000000000000001111"
+        },
+        "internalCalls": [
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000001
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x9E30A82E98C17650B4E4CE6C45A9779349073B35",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0x5e181bdde2fa8af7265cb3124735e9a13779c021"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000004
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xdead"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1
+           ]
+          },
+          "internalCalls": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "info": {
+       "name": "repay",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+         "name": "getUnderlyingPrice",
+         "Decoded calldata": [
+          "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+         ],
+         "Decoded returnvalue types": [
+          "uint256"
+         ],
+         "Decoded returnvalue": [
+          1000000000000000001
+         ]
+        },
+        "internalCalls": []
+       }
+      ]
+     }
+    ]
+   ],
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002c0": [
+    [
+     {
+      "info": {
+       "name": "borrow",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "name": "x",
+         "addr": "0xabc0000000000000000000000000000000001111"
+        },
+        "internalCalls": [
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            5000000000000000000
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x9E30A82E98C17650B4E4CE6C45A9779349073B35",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0x5e181bdde2fa8af7265cb3124735e9a13779c021"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            5000000000000000004
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xdead"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1
+           ]
+          },
+          "internalCalls": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "info": {
+       "name": "repay",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+         "name": "getUnderlyingPrice",
+         "Decoded calldata": [
+          "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+         ],
+         "Decoded returnvalue types": [
+          "uint256"
+         ],
+         "Decoded returnvalue": [
+          5000000000000000000
+         ]
+        },
+        "internalCalls": []
+       }
+      ]
+     }
+    ]
+   ],
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002c1": [
+    [
+     {
+      "info": {
+       "name": "borrow",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "name": "x",
+         "addr": "0xabc0000000000000000000000000000000001111"
+        },
+        "internalCalls": [
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000000
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x9E30A82E98C17650B4E4CE6C45A9779349073B35",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0x5e181bdde2fa8af7265cb3124735e9a13779c021"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000005
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xdead"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1
+           ]
+          },
+          "internalCalls": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "info": {
+       "name": "repay",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+         "name": "getUnderlyingPrice",
+         "Decoded calldata": [
+          "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+         ],
+         "Decoded returnvalue types": [
+          "uint256"
+         ],
+         "Decoded returnvalue": [
+          1000000000000000000
+         ]
+        },
+        "internalCalls": []
+       }
+      ]
+     }
+    ]
+   ],
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002c2": [
+    [
+     {
+      "info": {
+       "name": "borrow",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "name": "x",
+         "addr": "0xabc0000000000000000000000000000000001111"
+        },
+        "internalCalls": [
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            3
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x9E30A82E98C17650B4E4CE6C45A9779349073B35",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0x5e181bdde2fa8af7265cb3124735e9a13779c021"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            9
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xdead"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1
+           ]
+          },
+          "internalCalls": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "info": {
+       "name": "repay",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+         "name": "getUnderlyingPrice",
+         "Decoded calldata": [
+          "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+         ],
+         "Decoded returnvalue types": [
+          "uint256"
+         ],
+         "Decoded returnvalue": [
+          3
+         ]
+        },
+        "internalCalls": []
+       }
+      ]
+     }
+    ]
+   ],
+   "0x5E181bDde2fA8af7265CB3124735E9a13779c021|0x00000000000000000000000000000000000000000000000000000000000002c3": [
+    [
+     {
+      "info": {
+       "name": "borrow",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "name": "x",
+         "addr": "0xabc0000000000000000000000000000000001111"
+        },
+        "internalCalls": [
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000000000000000000
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x9E30A82E98C17650B4E4CE6C45A9779349073B35",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0x5e181bdde2fa8af7265cb3124735e9a13779c021"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1000000000000000000000000000007
+           ]
+          },
+          "internalCalls": []
+         },
+         {
+          "info": {
+           "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+           "name": "getUnderlyingPrice",
+           "Decoded calldata": [
+            "0xdead"
+           ],
+           "Decoded returnvalue types": [
+            "uint256"
+           ],
+           "Decoded returnvalue": [
+            1
+           ]
+          },
+          "internalCalls": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "info": {
+       "name": "repay",
+       "addr": "0x5E181bDde2fA8af7265CB3124735E9a13779c021"
+      },
+      "internalCalls": [
+       {
+        "info": {
+         "addr": "0x833E440332CAA07597A5116FBB6163F0E15F743D",
+         "name": "getUnderlyingPrice",
+         "Decoded calldata": [
+          "0xa80e737ded94e8d2483ec8d2e52892d9eb94cf1f"
+         ],
+         "Decoded returnvalue types": [
+          "uint256"
+         ],
+         "Decoded returnvalue": [
+          1000000000000000000000000000000
+         ]
+        },
+        "internalCalls": []
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,3 @@
+    0xaaaa.transfer
+        0xbbbb.0x313ce567
+        0xcccc.approve

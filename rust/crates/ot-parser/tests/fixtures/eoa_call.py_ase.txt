@@ -1,0 +1,5 @@
+[Meta Info]  TxHash: 0xb42254ec52207e4281159c5724207f2e2312d5183a837d4b887da9ed9727de5f   tx.origin: 0x710295b5f326c2e47e6dd2e7f6b5b0f7c5ac2f24
+    [CALL] { value:0.00e+00 } 0xaaaa00000000000000000000000000000000000a.() -> None
+        [CALL] { gas:50000, value:1.00e+18 } 0x830eba02481b20f07cbb988312e23f3ade93cc1e.fallback() -> None
+        [CALL] { gas:50000, value:0.00e+00 } 0xbbbb00000000000000000000000000000000000b.0xa9059cbb(830e...0001) -> None
+            [CALL] { gas:50000, value:5.00e+00 } 0x830eba02481b20f07cbb988312e23f3ade93cc1e.fallback() -> None
