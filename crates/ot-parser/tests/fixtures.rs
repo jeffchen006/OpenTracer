@@ -525,3 +525,38 @@ fn fork_inactive_delegatecall_is_invalid_exit_without_frame() {
         assert_eq!(n[2].1["structLogsEnd"], 1);
     }
 }
+
+#[test]
+fn reg_stack_underflow_create_is_error_exit() {
+    // callee code starts with CREATE: empty stack, "stack underflow"; Python raises IndexError
+    let (m, t) = synth(vec![
+        step("CALL", 1, &["0x0", "0x0", "0x0", "0x0", "0x0", C2, "0x100"], 0, None),
+        step("CREATE", 2, &[], 0, Some("stack underflow (0 <=> 3)")),
+        step("STOP", 1, &["0x0"], 0, None),
+    ]);
+    let n = nodes(&parse(&m, &t, &ParseCtx::default()).unwrap());
+    let shape: Vec<(usize, &str)> = n.iter().map(|(d, m)| (*d, ty(m))).collect();
+    assert_eq!(shape, vec![(0, ""), (1, "firstCall"), (2, "call")]);
+    assert_eq!(n[2].1["structLogsEnd"], 1);
+    assert_eq!(n[2].1["reverted"], true);
+    assert!(parse(&m, &t, &ParseCtx::python_compat()).is_err());
+}
+
+#[test]
+fn reg_creation_tx_contract_nonce_is_one() {
+    // the created address is in the pre-state with nonce 0; its inner CREATE uses nonce 1
+    let a = "0x6295ee1b4f6dd65047762f924ecd367c17eabf8f";
+    let (mut m, t) = synth(vec![
+        step("CREATE", 1, &["0xd", "0x0", "0x0"], 0, None),
+        step("REVERT", 2, &["0x20", "0x0"], 0, None),
+        step("STOP", 1, &["0x0"], 0, None),
+    ]);
+    m.to = None;
+    let mut c = ParseCtx::default();
+    c.created_address = Some(a.into());
+    c.nonces.insert(a.into(), 0);
+    let n = nodes(&parse(&m, &t, &c).unwrap());
+    assert_eq!(n[1].1["addr"], a);
+    assert_eq!(n[2].1["addr"], ot_parser::create_address(a, 1));
+    assert_eq!(n[2].1["addr"], "0x64e2ebd6405af8cb348aec519084d3fff42ebba6");
+}

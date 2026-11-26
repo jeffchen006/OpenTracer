@@ -12,6 +12,7 @@ EVM transaction trace analyzer and visualizer, written in Rust. Paper: ASE 2024 
 | Output where Python works | — | **19 / 19 byte-identical** (tree JSON, `visualizeASE`, `visualize`, decoded) |
 | Call frames vs geth `callTracer` | 161 / 664 | **664 / 664** |
 | Fuzzed programs vs revm (stack, tree) | — | **3 840 cases, 0 failures** |
+| ethereum/tests GeneralStateTests (1 660 files, 1.78 M steps) | — | **149 / 149 opcodes covered, 0 failures** |
 | README example tx, parse + decode + print (wall, cached trace) | 0.72 s | **0.03 s** |
 
 Details: [DIFFTEST.md](DIFFTEST.md).

@@ -441,6 +441,8 @@ pub fn run_with(world: &[Account], tx: &Tx, spec: SpecId, bp: &BlockParams) -> R
         result: format!("{:?}", res.as_ref().err()), gas_limit: tx.gas, depth: 1, opened_at: None, first_step: None,
         last_step: None, is_precompile: false, accesses: vec![], logs: vec![], selfdestruct: None, children: vec![],
     });
+    // revm says Success for an aborted creation tx (EIP-2681): the root frame is the truth
+    let ok = ok && insp.root.as_ref().map_or(true, |r| r.success);
     let trace = Trace { gas: gas_used, failed: !ok, return_value: ret.trim_start_matches("0x").to_string(), struct_logs: insp.logs };
     let meta = TxMeta {
         hash: format!("0x{:064x}", fxhash(&trace)),

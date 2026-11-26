@@ -9,7 +9,7 @@
 | Fork schedule | 17 real mainnet boundaries (block before/after, EIP data) | `MAINNET.fork_at` **34/34** |
 | **A2** grammar fuzzer vs revm | 3 000 cases (Cancun/Prague/Osaka), 689 k steps, 37 k frames, 102 ops, depth ≤ 100 | **0 hard failures** (`step_effect`, `Tracker` height, parser tree, prune) |
 | **A2-fork** | 840 cases, 14 forks, old-fork-only and newer-op programs, 2 geth naming dialects | **0 hard failures**; `EvmEnv::detect` exact |
-| **B** ethereum/tests v17.2 GeneralStateTests | 1 660 files in 27 dirs; `cargo test`: 166 files, gas ≤ 400 k | 165 runs, 61 k steps, 0 hard; opcode coverage **126/149**; 332 files, gas ≤ 1 M: **139/149 (93 %)** |
+| **B** ethereum/tests v17.2 GeneralStateTests | full: 1 660 files, 1 646 runs, 1.78 M steps; `cargo test`: 166 files, gas ≤ 400 k | opcode coverage **149/149 (100 %)**, 102 undefined bytes executed; **0 hard failures** (oracle, `step_effect`, tracker, parser) |
 | **C** Rust vs Python | 44 mainnet txs, 14 forks (2016 DAO … 2026 Osaka), Python-written caches | Python fetcher crashes **14/44**, parser **25/44**. Where Python works (19): tree JSON, `visualizeASE`, `visualize`, decoded **19/19 byte-identical** |
 | **C** cache sharing | Python cache → Rust; Rust cache → Python | 44/44 read; 19/19 Python outputs identical from Rust-written caches; `settings.toml` loads |
 | **C** fork detection | same 44 txs | `EvmEnv::detect` = schedule fork **44/44** |
@@ -17,9 +17,9 @@
 | Client dialects (ot-fetch) | 150 traces × 9 dialects = 1 350 | **0 mismatches** |
 
 ```bash
-cargo test -p ot-difftest                                    # all of the above, offline, ~4 min (debug)
+cargo test -p ot-difftest      # all of the above, offline, ~4 min (debug); Rust->Python cache test needs OT_PY + OT_PY_ROOT
 cargo run --release -p ot-difftest --bin difftest -- --cases 100000 --only a2
-OT_B_PER_TEST=4 cargo run --release -p ot-difftest --bin difftest -- --only b   # full B
+OT_B_PER_TEST=1 cargo run --release -p ot-difftest --bin difftest -- --only b   # full B (~15 min)
 ```
 
 <details><summary>Bugs found (all reported to the owners)</summary>
@@ -39,6 +39,9 @@ OT_B_PER_TEST=4 cargo run --release -p ot-difftest --bin difftest -- --only b   
 | 11 | ot-parser | decoded storage: Python looks up preimages with the unpadded key; compat now does the same | fixed (compat = Python) |
 | 12 | ot-fetch | 64-digit decimal stack word read as hex (decimal dialect) | fixed |
 | 13 | oracle (own) | revm reports an aborted CREATE (EIP-2681) as `Return` without address | fixed |
+| 14 | ot-parser | CREATE with empty stack (stack underflow) at pc 0 of a frame → `IndexError` (stBadOpcode/undefinedOpcodeFirstByte) | fixed (ext; compat raises like Python) |
+| 15 | ot-parser | inner CREATE address wrong when the new contract pre-exists with nonce 0 (stRevertTest/RevertInCreateInInit_Paris) | fixed |
+| 16 | oracle (own) | aborted creation tx (EIP-2681): revm says Success; status now from the root frame | fixed |
 | P1 | Python fetcher | `sys.exit` on 27 opcodes missing from `StackCarpenter` (TLOAD, TSTORE, MCOPY, BLOBHASH, BLOBBASEFEE, PREVRANDAO, CLZ, SLOTNUM, EOF …): 13/44 txs | Python bug |
 | P2 | Python fetcher | `dict(error)` on geth's string `error` → ValueError (any OOG step) | Python bug |
 | P3 | Python parser | `sys.exit("calldatasize is changed")` / KeyError `calldatasize`: 25/44 txs | Python bug |
@@ -51,7 +54,7 @@ OT_B_PER_TEST=4 cargo run --release -p ot-difftest --bin difftest -- --only b   
 
 <details><summary>Intended deviations / soft diffs (not counted as failures)</summary>
 
-- `treecmp::SOFT`: inner CREATE leaf without init code; failed-CREATE address 0x0 when no nonce or ADDRESS is available; python_compat on full vs pruned logs (`"Raw returnvalue"` on gasless exit, same as Python).
+- `treecmp::SOFT`: inner CREATE leaf without init code; failed-CREATE address 0x0 when no nonce or ADDRESS is available; python_compat on full vs pruned logs (`"Raw returnvalue"` on gasless exit, same as Python); python_compat `IndexError` on a frame that underflows at its first op (Python raises too).
 - Extended mode (`ParseCtx::default()`) adds keys and parses reverted txs; see `crates/*/DEVIATIONS.md`.
 
 </details>
@@ -59,7 +62,7 @@ OT_B_PER_TEST=4 cargo run --release -p ot-difftest --bin difftest -- --only b   
 <details><summary>Method and limits</summary>
 
 - **Oracle A** (`src/oracle.rs`): revm `Inspector` emits geth struct logs (pc, op, gas, gasCost, depth from 1, minimal-hex stack, 32-byte memory words, `storage` on SLOAD/SSTORE, geth error strings and op names) and a ground-truth call tree (kind, caller, code address, value, input, output, success, sload/sstore/tload/tstore, logs, step ranges). Runs over 400 k steps or 512 MB of snapshots are skipped.
-- **B**: each (test, newest fork, ≤ N post indexes) runs under revm with the test `env`; post state is not checked (revm is trusted). Coverage = executed ot_core ops active ≤ Cancun. Not covered in the subset: OR, XOR, CHAINID, BLOBBASEFEE, DUP13–16, SWAP15–16 (all covered by A1/A2).
+- **B**: each (test, newest fork, ≤ N post indexes) runs under revm with the test `env`; post state is not checked (revm is trusted). Coverage = executed ot_core ops active ≤ Cancun. `cargo test` clamps gas (coverage 126/149 there); the full run covers all 149.
 - **C**: traces fetched by Python's own `fetcher().getTrace` (`scripts/fetch_mainnet.py`). Where Python crashes, the cache is written with Python's prune plus the missing arities. Goldens: `scripts/py_ref.py` runs the real `python-legacy` code; Etherscan and slither are offline stubs. Diff: `to_dict` key by key, text byte by byte.
 - **Eras in C**: Homestead (2016 DAO), Spurious Dragon, Byzantium, Petersburg, Istanbul, Muir Glacier, Berlin, London, Gray Glacier, Paris, Shanghai, Cancun ×2, Prague, Osaka ×30. Gap: Frontier, Tangerine Whistle, Arrow Glacier.
 - **Clients**: only the QuickNode demo (Geth 1.17.8) serves public struct logs. drpc serves `callTracer` only; reth/erigon/publicnode endpoints block `debug_*`. So the client dialects are synthetic (rewritten revm traces), not real erigon/reth/nethermind output.

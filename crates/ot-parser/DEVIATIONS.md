@@ -68,6 +68,8 @@ EIP-6780. Compat mode is fork-agnostic, like Python.
 | decodeABIStorage: slot hash with a leading 0 nibble (stack word `0xd0d5…` vs preimage `0x0d0d5…`) | never decoded (README tx 0xed2e…: `balances[msg.sender]` stays raw) | compat: same; [ext] decoded (`0xe[ CALLER-… ]`) |
 | `simpleAnalyze` | `list(set())` (random order) | sorted |
 | `track` SELFCALLVALUE | `NameError` | returns the data source |
+| op with error "stack underflow" (e.g. code starts with CREATE) | `IndexError` | compat: same; [ext] exceptional halt only (`exit: "gasless"`, reverted) |
+| nonce of a created contract whose address is in the pre-state | n/a | [ext] set to 1 (0 before Spurious Dragon), not the pre-state value |
 
 ## Value formats (same as Python)
 

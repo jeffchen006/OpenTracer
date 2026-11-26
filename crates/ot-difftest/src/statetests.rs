@@ -50,7 +50,9 @@ impl BReport {
         let want: Vec<&'static str> = ot_core::OPCODES.iter().flatten()
             .filter(|o| o.fork <= ot_core::Fork::Cancun)
             .map(|o| o.name).collect();
-        let missing: Vec<&'static str> = want.iter().copied().filter(|n| !self.executed_ops.contains(*n)).collect();
+        // match by byte: geth names 0x44 DIFFICULTY, SHA3 aliases, etc.
+        let seen: BTreeSet<u8> = self.executed_ops.iter().filter_map(|n| ot_core::by_name(n)).map(|o| o.byte).collect();
+        let missing: Vec<&'static str> = want.iter().copied().filter(|n| !ot_core::by_name(n).map_or(false, |o| seen.contains(&o.byte))).collect();
         (want.len() - missing.len(), want.len(), missing)
     }
     pub fn summary(&self) -> String {

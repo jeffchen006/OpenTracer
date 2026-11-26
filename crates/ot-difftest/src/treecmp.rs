@@ -163,6 +163,7 @@ pub const SOFT: &[&str] = &[
     "parse.addr.failed_create",            // failed CREATE*: struct log pushes 0, address not derived
     "parse.sender.failed_create",          // msg.sender inside such a frame
     "prune",                               // python_compat on pruned vs full logs (Python sees pruned)
+    "compat.error.python_indexerror",      // python_compat raises IndexError on an underflowed frame, as Python does
 ];
 pub fn is_soft(k: &str) -> bool { SOFT.contains(&k) }
 
@@ -187,6 +188,8 @@ pub fn check_parser_with(r: &Run, evm: Option<&ot_core::EvmEnv>) -> Vec<(String,
             let d = first_diff(&ja, &jb);
             out.push(("prune".into(), format!("full vs pruned differ at char {d}: ...{}... vs ...{}...", &ja[d.saturating_sub(60)..(d + 60).min(ja.len())], &jb[d.saturating_sub(60)..(d + 60).min(jb.len())])));
         },
+        // Python raises IndexError on stack[-1] of an underflowed frame too: intended
+        (Err(e), _) if e.contains("IndexError") && r.trace.struct_logs.iter().any(|l| l.error.as_ref().and_then(|x| x.as_str()).map_or(false, |x| x.starts_with("stack underflow"))) => out.push(("compat.error.python_indexerror".into(), e)),
         (Err(e), _) => out.push(("compat.error".into(), e)),
         (_, Err(e)) => out.push(("prune.error".into(), e)),
     }

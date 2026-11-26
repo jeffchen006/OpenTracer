@@ -278,7 +278,15 @@ pub(crate) fn run(meta: &TxMeta, trace: &Trace, ctx: &ParseCtx, mode: Mode) -> R
         }
     }
     let global = e.global();
-    if create { e.created.insert(root_addr.clone()); }
+    if create {
+        e.created.insert(root_addr.clone());
+        // [ext] EIP-161: the created contract starts at nonce 1 (pre-state value is stale),
+        // also during an init that later reverts
+        if ext {
+            let start = if e.env.fork >= ot_core::Fork::SpuriousDragon { 1 } else { 0 };
+            e.nonces.insert(py_addr(&root_addr, true), start);
+        }
+    }
     if ext {
         e.tree.info.insert("evmVersion".into(), json!(e.env.fork.as_str()));
         e.tree.info.insert("client".into(), serde_json::to_value(e.env.client).unwrap_or(Value::Null));
@@ -351,6 +359,13 @@ pub(crate) fn run(meta: &TxMeta, trace: &Trace, ctx: &ParseCtx, mode: Mode) -> R
             };
             if undefined { op = "INVALID" }
         }
+        // [ext] an op that failed on stack underflow did not execute: handle it only
+        // as an exceptional halt (its operands are missing)
+        if ext && has_err && op != "INVALID"
+            && ot_core::by_name(op).map_or(false, |o| s.stack.as_ref().map_or(0, |v| v.len()) < o.inputs as usize)
+        {
+            op = "(stack underflow)";
+        }
 
         // ---------- chain 1: frame entry ----------
         // [ext] an op that fails AND leaves the frame (next depth lower) must still reach chain 2
@@ -388,7 +403,8 @@ pub(crate) fn run(meta: &TxMeta, trace: &Trace, ctx: &ParseCtx, mode: Mode) -> R
                         if let Some(n) = e.nonces.get_mut(&creator) { *n += 1 }
                         // EIP-161 (Spurious Dragon): new contracts start at nonce 1
                         let start = if e.env.fork >= ot_core::Fork::SpuriousDragon { 1 } else { 0 };
-                        e.nonces.entry(addr.clone()).or_insert(start);
+                        // (an address that existed with nonce 0 and no code also gets it)
+                        e.nonces.insert(addr.clone(), start);
                     }
                 }
                 let mut info = json!({"type": op.to_lowercase(), "structLogsStart": i, "addr": addr});
