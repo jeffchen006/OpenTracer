@@ -52,7 +52,7 @@ def main():
     if not url:
         import toml
         root = os.path.join(HERE, "..", "..")
-        for c in [os.path.join(root, "settings.toml"), os.path.join(HERE, "..", "settings.toml")]:
+        for c in [os.path.join(HERE, "..", "settings.toml"), os.path.join(root, "settings.toml")]:
             if os.path.exists(c):
                 url = toml.load(c)["settings"]["rpcProviders"][0]; break
     latest = int(rpc(url, "eth_blockNumber", []), 16)

@@ -1,7 +1,7 @@
 //! Oracle C, cache sharing:
 //! * Python -> Rust: every trace in corpus/mainnet was written by Python (gzip+pickle); Rust reads all of them.
 //! * Rust -> Python: Rust re-writes each cache from its typed `Trace`; the ORIGINAL Python parser
-//!   (scripts/py_ref.py, needs OT_PY + OT_PY_ROOT or the default /tmp venv/worktree) must give
+//!   (scripts/py_ref.py, needs OT_PY (python with web3/eth-abi) + OT_PY_ROOT (python-legacy worktree); skipped if unset) must give
 //!   byte-identical to_dict JSON and visualizeASE text to the goldens made from the Python-written caches.
 //! * settings.toml from the repo loads unchanged.
 use ot_difftest::mainnet::*;
@@ -20,8 +20,8 @@ fn python_cache_readable_by_rust() {
 
 #[test]
 fn rust_cache_readable_by_python() {
-    let py = std::env::var("OT_PY").unwrap_or_else(|_| "/tmp/claude-666461/ot-difftest-venv/bin/python".into());
-    let root = std::env::var("OT_PY_ROOT").unwrap_or_else(|_| "/tmp/claude-666461/ot-legacy".into());
+    let py = std::env::var("OT_PY").unwrap_or_default();
+    let root = std::env::var("OT_PY_ROOT").unwrap_or_default();
     if !std::path::Path::new(&py).exists() || !std::path::Path::new(&root).exists() { eprintln!("skip: no python ({py}) / worktree ({root})"); return }
     let dir = corpus_dir();
     let tmp = std::env::temp_dir().join(format!("ot-difftest-cache-{}", std::process::id()));
@@ -52,8 +52,9 @@ fn rust_cache_readable_by_python() {
 
 #[test]
 fn settings_toml_loads() {
-    let p = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../settings.toml");
-    let p = if p.exists() { p } else { PathBuf::from("/tmp/claude-666461/ot-legacy/settings.toml") };
+    // workspace root = repo root
+    let p = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../settings.toml");
+    let p = if p.exists() { p } else { PathBuf::from(std::env::var("OT_PY_ROOT").unwrap_or_default()).join("settings.toml") };
     if !p.exists() { return }
     let s = ot_fetch::Settings::load(&p).expect("settings.toml loads");
     assert!(!s.rpc_providers.is_empty() && !s.etherscan_api_keys.is_empty());

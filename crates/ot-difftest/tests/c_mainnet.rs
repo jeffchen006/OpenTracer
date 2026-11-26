@@ -1,5 +1,5 @@
 //! Oracle C (Rust vs Python on cached mainnet traces) and D (vs geth callTracer).
-//! Offline: uses rust/corpus/mainnet (Python cache files + Python goldens in py/).
+//! Offline: uses corpus/mainnet (Python cache files + Python goldens in py/).
 use ot_difftest::mainnet::*;
 
 #[test]

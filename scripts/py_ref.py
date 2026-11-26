@@ -23,7 +23,7 @@ Network modules are replaced by offline stubs:
   staticAnalyzer.analyzer.Analyzer: no slither; funcSigMap from the same ABIs.
 web3, eth_abi, fetchPackage, trackerPackage, parserPackage are the real modules.
 
-Usage: py_ref.py --py-root /tmp/.../ot-legacy [--corpus rust/corpus/mainnet] [--out <corpus>/py] [tx ...]
+Usage: py_ref.py --py-root /tmp/.../ot-legacy [--corpus corpus/mainnet] [--out <corpus>/py] [tx ...]
 """
 import argparse, contextlib, glob, io, json, os, sys, traceback, types
 

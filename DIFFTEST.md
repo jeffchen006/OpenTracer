@@ -63,6 +63,6 @@ OT_B_PER_TEST=4 cargo run --release -p ot-difftest --bin difftest -- --only b   
 - **C**: traces fetched by Python's own `fetcher().getTrace` (`scripts/fetch_mainnet.py`). Where Python crashes, the cache is written with Python's prune plus the missing arities. Goldens: `scripts/py_ref.py` runs the real `python-legacy` code; Etherscan and slither are offline stubs. Diff: `to_dict` key by key, text byte by byte.
 - **Eras in C**: Homestead (2016 DAO), Spurious Dragon, Byzantium, Petersburg, Istanbul, Muir Glacier, Berlin, London, Gray Glacier, Paris, Shanghai, Cancun ×2, Prague, Osaka ×30. Gap: Frontier, Tangerine Whistle, Arrow Glacier.
 - **Clients**: only the QuickNode demo (Geth 1.17.8) serves public struct logs. drpc serves `callTracer` only; reth/erigon/publicnode endpoints block `debug_*`. So the client dialects are synthetic (rewritten revm traces), not real erigon/reth/nethermind output.
-- Data: `corpus/mainnet` (7.6 MB, committed, incl. Python goldens in `py/`), `corpus/forks` (7 KB); `corpus/statetests` (121 MB, gitignored in `rust/.gitignore`; `scripts/fetch_statetests.sh`). Python env: a `python-legacy` worktree + a venv with web3/eth-abi/toml (`OT_PY`, `OT_PY_ROOT`).
+- Data: `corpus/mainnet` (7.6 MB, committed, incl. Python goldens in `py/`), `corpus/forks` (7 KB); `corpus/statetests` (121 MB, gitignored; `scripts/fetch_statetests.sh`). Python env: a `python-legacy` worktree + a venv with web3/eth-abi/toml (`OT_PY`, `OT_PY_ROOT`).
 
 </details>

@@ -27,3 +27,8 @@ playground.ipynb
 
 */target
 rust/target
+
+# Rust
+/target
+corpus/statetests/
+__pycache__/
